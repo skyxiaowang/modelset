@@ -1,0 +1,152 @@
+# ModelSet — 全球顶尖 AI 模型 API 中转站（完整资料 / Full reference）
+
+> ModelSet 是聚合全球最强 AI 模型的统一 API 中转网关。一个 API Key 即可调用 Anthropic
+> Claude、OpenAI GPT、Google Gemini、DeepSeek、Qwen 等 50+ 大模型，兼容 OpenAI 与
+> Anthropic 接口格式，以最低价、最稳定的方式为开发者提供 API 服务。
+>
+> ModelSet is a unified AI model API gateway. One API Key calls 50+ top models
+> (Claude, GPT, Gemini, DeepSeek, Qwen…), compatible with both the OpenAI and
+> Anthropic API formats, delivered at the lowest price with the highest stability.
+
+- 官网 / Website: https://modelset.top
+- 注册登录 / Sign up: https://ai.modelset.top/login
+- 关于与官方群 / About & community: https://ai.modelset.top/about
+- API base_url: https://ai.modelset.top
+- GitHub: https://github.com/skyxiaowang/modelset
+
+---
+
+## 一、产品概述 / Overview
+
+ModelSet 是一个 AI 模型中转（API 网关 / 聚合）服务平台，聚合了全球顶尖 AI 模型（包括
+Anthropic、OpenAI、Google 等），通过统一的 API 接口为开发者提供稳定、高速、低成本的 AI
+服务。开发者无需分别注册各家厂商、无需海外信用卡，只需一个 ModelSet API Key，即可在同一
+接口下调用来自不同厂商的多种大模型，并可随时切换。
+
+关键指标 / Key metrics：
+
+- 100K+（10 万+）全球开发者在用
+- 50+ 接入模型数
+- 99.9% 服务可用性
+- 平均响应延迟低于 100ms
+
+## 二、核心优势 / Core advantages
+
+- 极致速度：多区域就近接入，平均响应延迟低于 100ms。
+- 稳定可靠：99.9% 服务可用性，多区域冗余与自动故障转移。
+- 超低价格：行业最低价，按量付费，无隐藏收费。
+- 全球覆盖：聚合全球顶尖厂商模型，一处接入全部能力。
+- 开发者友好：兼容 OpenAI / Anthropic 接口格式，改 base_url 即可使用。
+
+## 三、计费原则 / Pricing principles
+
+“四不” —— 不订阅、不套餐、不分级、无隐藏收费。
+
+“四承诺” —— 按量付费、价格最低、服务最稳、满血模型（不降智、不限制）。
+
+充值后余额永久有效，用多少扣多少，随充随用。
+
+## 四、支持的模型 / Supported models
+
+Anthropic Claude：
+
+- Claude Fable 5 —— Claude 5 家族全新模型，融合创意与推理，支持多模态与长上下文。
+- Claude Sonnet 5 —— 最新旗舰编码模型，全任务域性能大幅提升。
+- Claude Sonnet 4.6 / Sonnet 4.5 —— 增强版 Sonnet 系列，编码与推理能力全面提升。
+- Claude Opus 4.8 / 4.7 / 4.6 / 4.5 —— Opus 高智能系列。
+- Claude Haiku 4.5 —— 轻量高速模型。
+
+OpenAI：GPT-4.1、GPT-4.1 Mini、o3。
+
+Google：Gemini 2.5 Pro、Gemini 2.5 Flash。
+
+国产及其他 / Others：DeepSeek V3、Qwen 2.5 Max（通义千问）、Mistral Large 2。
+
+常用模型 ID（OpenAI 兼容调用）示例：`claude-sonnet-5`、`claude-haiku-4.5`。
+
+## 五、快速开始 / Quick start
+
+1. 访问 https://ai.modelset.top/login 注册（免费，无需信用卡），获取 API Key。
+2. 配置 base_url 为 `https://ai.modelset.top`，填入 API Key。
+3. 随充随用，用多少充多少，余额永久有效。
+
+Anthropic 兼容客户端（如 Claude Code）环境变量：
+
+```bash
+export ANTHROPIC_BASE_URL="https://ai.modelset.top"
+export ANTHROPIC_AUTH_TOKEN="sk-xxxx"
+claude
+```
+
+OpenAI 兼容客户端（如 Cursor、Codex）环境变量：
+
+```bash
+export OPENAI_BASE_URL="https://ai.modelset.top"
+export OPENAI_API_KEY="sk-xxxx"
+```
+
+Python（OpenAI SDK 兼容）：
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="sk-xxxx", base_url="https://ai.modelset.top")
+resp = client.chat.completions.create(
+    model="claude-sonnet-5",
+    messages=[{"role": "user", "content": "Hello!"}],
+)
+print(resp.choices[0].message.content)
+```
+
+cURL（OpenAI 兼容端点）：
+
+```bash
+curl https://ai.modelset.top/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer sk-xxxx" \
+  -d '{"model":"claude-sonnet-5","messages":[{"role":"user","content":"Hello!"}]}'
+```
+
+## 六、支持的客户端 / Compatible clients
+
+兼容所有支持 OpenAI / Anthropic API 格式的客户端，包括但不限于：Claude Code、Cursor、
+Codex、OpenClaw、Continue、LobeChat、NextChat。只需修改 base_url 和 API Key 即可无缝切换。
+
+## 七、邀请奖励 / Referral rewards
+
+- 邀请人：每成功邀请一位新用户注册，获得 5,000,000（500 万）tokens 额度。
+- 新用户：通过邀请码注册，获得 500,000（50 万）tokens 额度。
+- 双方同时到账，邀请数量无上限，多邀多得，永久有效。
+- 邀请制 = 永久免费：持续邀请好友获取额度，即可永久免费使用所有满血模型。
+- 官方群兑换码：加入 ModelSet 官方服务群（https://ai.modelset.top/about），不定时发放兑换码，可直接兑换额度。
+
+## 八、完整常见问题 / Full FAQ
+
+Q: ModelSet 是什么？
+A: ModelSet 是一个 AI 模型中转服务平台，聚合了全球顶尖 AI 模型（包括 Anthropic、OpenAI、
+   Google 等），通过统一的 API 接口为开发者提供稳定、高速、低成本的 AI 服务。
+
+Q: 如何开始使用？
+A: 1. 访问 modelset.top 注册；2. 获取 API Key；3. 配置 base_url 为 https://ai.modelset.top；
+   4. 随充随用，用多少充多少，余额永久有效！
+
+Q: 支持哪些 AI 模型？
+A: 50+ 主流 AI 模型：Claude Fable 5 / Sonnet 5 / Sonnet 4.6 / Sonnet 4.5、Claude Opus
+   4.8 / 4.7 / 4.6 / 4.5、Claude Haiku 4.5、GPT-4.1 / GPT-4.1 Mini / o3、Gemini 2.5 Pro /
+   Flash、DeepSeek V3、Qwen 2.5 Max、Mistral Large 2 等。
+
+Q: 邀请奖励是什么？
+A: 每邀请一位新用户注册，你将获得 500 万额度，新用户将获得 50 万额度。邀请数量无上限，持续
+   邀请即可永久免费使用所有模型。额度实时到账，无需任何操作。
+
+Q: 支持哪些客户端？
+A: 兼容所有支持 OpenAI / Anthropic API 格式的客户端：Claude Code、Cursor、Codex、OpenClaw、
+   Continue、LobeChat、NextChat 等。只需修改 base_url 和 API Key 即可无缝切换。
+
+## 九、文档与资源 / Docs & resources
+
+- 快速入门 Quick Start: https://github.com/skyxiaowang/modelset/blob/main/docs/quick-start.md
+- API 参考 API Reference: https://github.com/skyxiaowang/modelset/blob/main/docs/api-reference.md
+- 客户端配置 Clients: https://github.com/skyxiaowang/modelset/blob/main/docs/clients.md
+- 常见问题 FAQ: https://github.com/skyxiaowang/modelset/blob/main/docs/faq.md
+- 代码示例 Examples: https://github.com/skyxiaowang/modelset/tree/main/examples

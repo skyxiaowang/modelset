@@ -26,6 +26,8 @@ Thumbs.db
 # Build output
 *.html.bak
 code_*.html
+deploy/
+modelset-deploy.zip
 
 # Secrets
 *.pem
