@@ -18,7 +18,7 @@
 [![50+ 模型](https://img.shields.io/badge/模型-50%2B-c4755a?style=for-the-badge)](https://modelset.top)
 [![100K+ 开发者](https://img.shields.io/badge/开发者-100K%2B-2a2a2a?style=for-the-badge)](https://modelset.top)
 
-[🚀 免费获取 API Key](https://modelset.top/login) · [📖 文档](docs/quick-start.md) · [💬 社区](https://modelset.top/about) · [📄 FAQ](docs/faq.md)
+[🚀 免费获取 API Key](https://modelset.top/login) · [🎁 ￥1 购 $20](#-新用户福利1-购-20-额度) · [📖 文档](docs/quick-start.md) · [💬 社区](https://modelset.top/about) · [📄 FAQ](docs/faq.md)
 
 </div>
 
@@ -84,7 +84,17 @@ claude
 | 🌍 **全球覆盖** | 50+ AI 模型，来自 Anthropic、OpenAI、Google、DeepSeek、阿里 — 一个统一 API |
 | 🔧 **开发者友好** | 兼容 OpenAI / Anthropic API 格式 — 即插即用，无需改代码 |
 
-### 我们只有一个活动
+### 🎁 新用户福利：￥1 购 $20 额度
+
+<div align="center">
+
+### ⏰ 限时活动 — 截至本月底！
+
+</div>
+
+新用户只需 **￥1 即可购买 $20 额度**，有效期一个月。有需要的按需购买，超低价体验所有模型！
+
+### 我们的活动
 
 <div align="center">
 
@@ -92,21 +102,30 @@ claude
 
 </div>
 
-我们**只有一个活动**：新用户注册即送 **500 万额度**，每邀请一个新用户再送 **500 万额度**。我们鼓励邀请制，这样你就可以**永久地免费使用所有模型**。
+邀请送 500 万额度活动持续进行中：**每邀请一个新用户，你获得 500 万额度**。
 
 | 邀请人 | 新用户 |
 |:------:|:------:|
-| **5,000,000** tokens | **5,000,000** tokens |
+| **5,000,000** tokens | **500,000** tokens |
 
 - 双方同时到账，邀请数量**无上限**
 - 多邀多得，**永久有效**
 - 持续邀请 = **永久免费使用所有满血模型**
 
-#### 💬 官方群兑换码
+> **额度没到账？** 如邀请后额度没有自动到账，请添加微信 **ccvibe2026**（备注 modelSet）联系我们处理。
 
-加入官方服务群，我们会**不定时放出兑换码**，可直接兑换额度使用。关注群消息，不错过每一次福利。
+#### 💬 微信社群 · 兑换码福利
+
+添加微信 **ccvibe2026** 并备注 **modelSet** 即可加入微信社群。
+
+- 每新加入 **10 名会员**，群内发放兑换码，**手慢无**！
+- 兑换码可用于本平台**所有模型**
 
 👉 [加入官方服务群 →](https://modelset.top/about)
+
+#### ✅ 每日签到送额度
+
+每天签到可获得**随机额度**奖励，可用于平台**所有模型**。坚持签到，积少成多！
 
 ### 没有套路
 
@@ -137,6 +156,7 @@ claude
 |------|---------|------|
 | Claude Fable 5 | `claude-fable-5` | 创意与推理融合，多模态与长上下文 |
 | Claude Sonnet 5 | `claude-sonnet-5` | 最新旗舰编码模型，超越 Sonnet 4 |
+| Claude Opus 5 | `claude-opus-5` | Anthropic 最强推理旗舰，全面超越 Opus 4.8 |
 | Claude Sonnet 4.6 | `claude-sonnet-4.6` | 增强版 Sonnet，编码与推理全面提升 |
 | Claude Sonnet 4.5 | `claude-sonnet-4.5` | 经典 Sonnet，速度与质量平衡 |
 | Claude Opus 4.8 | `claude-opus-4.8` | 最强推理旗舰，复杂科学计算与数学 |
@@ -185,13 +205,23 @@ claude
 - **服务最稳** — 全官方转发，99.9% 可用性保障
 - **满血模型** — 全部官转，拒绝掺假、缩水、替换
 
+#### 🎁 新用户优惠
+
+**￥1 → $20 额度**，有效期一个月，活动截至本月底。按需购买！
+
 #### 邀请奖励
 
 | 你获得 | 朋友获得 |
 |:------:|:--------:|
-| **5,000,000** tokens | **5,000,000** tokens |
+| **5,000,000** tokens | **500,000** tokens |
 
 双方同时到账。邀请无上限。永久有效。
+
+> **额度没到账？** 添加微信 **ccvibe2026**（备注 modelSet）联系我们。
+
+#### 每日签到
+
+每天签到获得**随机额度**奖励，可用于平台所有模型。
 
 ### 文档
 
@@ -215,9 +245,10 @@ claude
 ### 社区
 
 - 💬 [官方服务群](https://modelset.top/about) — 获取帮助、分享反馈、兑换码
+- 📱 **微信社群** — 添加微信 **ccvibe2026**（备注 modelSet）入群。每新加入 10 名会员发放兑换码，手慢无，可用于所有模型
 - 🐛 [GitHub Issues](https://github.com/skyxiaowang/modelset/issues) — 报告 Bug、建议功能
 - 📝 [帮助中心](https://modelset.top/about) — 教程和指南
-- 🟢 **微信** — 扫描上方二维码加入官方服务群
+- ✅ **每日签到** — 每天签到送随机额度，可用于所有模型
 
 <div align="center">
 

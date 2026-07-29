@@ -18,7 +18,7 @@
 [![50+ Models](https://img.shields.io/badge/models-50%2B-c4755a?style=for-the-badge)](https://modelset.top)
 [![100K+ Developers](https://img.shields.io/badge/developers-100K%2B-2a2a2a?style=for-the-badge)](https://modelset.top)
 
-[🚀 Get Started](https://modelset.top/login) · [📖 Documentation](docs/quick-start.md) · [💬 Community](https://modelset.top/about) · [📄 FAQ](docs/faq.md)
+[🚀 Get Started](https://modelset.top/login) · [🎁 ￥1 购 $20](#-new-user-special-1-for-20-credits) · [📖 Documentation](docs/quick-start.md) · [💬 Community](https://modelset.top/about) · [📄 FAQ](docs/faq.md)
 
 </div>
 
@@ -103,7 +103,17 @@ That's it. For detailed setup instructions, see [docs/quick-start.md](docs/quick
 | 🌍 **Global Scale** | 50+ AI models from Anthropic, OpenAI, Google, DeepSeek, Alibaba — one unified API |
 |  **Dev Friendly** | Compatible with OpenAI / Anthropic API formats — drop-in replacement, no code changes |
 
-## Our Only Campaign
+## 🎁 New User Special: ￥1 for $20 Credits
+
+<div align="center">
+
+### ⏰ Limited-time offer — ends at the end of this month!
+
+</div>
+
+New users can purchase **$20 in credits for just ￥1**. Credits are valid for one month. Buy as needed — experience all models at an ultra-low price!
+
+## Our Campaigns
 
 <div align="center">
 
@@ -111,25 +121,34 @@ That's it. For detailed setup instructions, see [docs/quick-start.md](docs/quick
 
 </div>
 
-We have **one and only one campaign**: Invite new users to register and get rewarded.
+The referral reward program continues: **Invite a new user = 5,000,000 tokens for you.**
 
-- **New users get 5,000,000 tokens** on registration
+- **New users get 500,000 tokens** on registration
 - **Every invite = another 5,000,000 tokens** for you
 
 | You get | Friend gets |
 |:-------:|:-----------:|
-| **5,000,000** tokens | **5,000,000** tokens |
+| **5,000,000** tokens | **500,000** tokens |
 
 - Both receive tokens instantly
 - **Unlimited** referrals
 - **Permanent** validity
 - Keep inviting = **use all full-power models for free forever**
 
-### 💬 Official Group Redemption Codes
+> **Reward not arrived?** If your referral credits haven't been credited automatically, add WeChat **ccvibe2026** (note: modelSet) and we'll resolve it for you.
 
-Join our official service group. We periodically release redemption codes that can be directly exchanged for tokens.
+### 💬 WeChat Community · Redemption Codes
+
+Add WeChat **ccvibe2026** with note **modelSet** to join our WeChat community group.
+
+- Every **10 new members** → redemption codes are distributed in the group — **first come, first served!**
+- Redemption codes can be used for **all models** on the platform
 
 👉 [Join Official Group →](https://modelset.top/about)
+
+### ✅ Daily Check-in = Free Credits
+
+Sign in daily to receive **random credit rewards** — applicable to **all models** on the platform. The more you check in, the more you earn!
 
 ## No Subscriptions. No Surprises.
 
@@ -160,6 +179,7 @@ Join our official service group. We periodically release redemption codes that c
 |-------|----------|-------------|
 | Claude Fable 5 | `claude-fable-5` | Creative + reasoning fusion, multimodal & long context |
 | Claude Sonnet 5 | `claude-sonnet-5` | Latest coding flagship, surpasses Sonnet 4 |
+| Claude Opus 5 | `claude-opus-5` | Strongest reasoning flagship, surpasses Opus 4.8 |
 | Claude Sonnet 4.6 | `claude-sonnet-4.6` | Enhanced Sonnet, coding & reasoning boost |
 | Claude Sonnet 4.5 | `claude-sonnet-4.5` | Classic Sonnet, speed & quality balance |
 | Claude Opus 4.8 | `claude-opus-4.8` | Top reasoning flagship, complex science & math |
@@ -205,13 +225,23 @@ Midjourney · Cohere · Groq · Perplexity · Stability AI
 - **Most reliable** — official forwarding, 99.9% uptime guarantee
 - **Full models** — no downgraded or substituted models
 
+### 🎁 New User Offer
+
+**￥1 → $20 credits**, valid for one month, ends at the end of this month. Buy as needed!
+
 ### Referral Program
 
 | You get | Friend gets |
 |:-------:|:-----------:|
-| **5,000,000** tokens | **5,000,000** tokens |
+| **5,000,000** tokens | **500,000** tokens |
 
 Both receive tokens instantly. Unlimited referrals. Permanent validity.
+
+> **Reward not arrived?** Add WeChat **ccvibe2026** (note: modelSet) for assistance.
+
+### Daily Check-in
+
+Sign in daily for **random credit rewards** — applicable to all models on the platform.
 
 ## API Usage Examples
 
@@ -268,9 +298,10 @@ ModelSet works with **any client or SDK** that supports **OpenAI** or **Anthropi
 ## Community
 
 - 💬 [Official Service Group](https://modelset.top/about) — Get help, share feedback, redeem codes
+- 📱 **WeChat Community** — Add WeChat **ccvibe2026** (note: modelSet) to join. Every 10 new members → redemption codes distributed (first come, first served), valid for all models
 - 🐛 [GitHub Issues](https://github.com/skyxiaowang/modelset/issues) — Report bugs, suggest features
 - 📝 [Help Center](https://modelset.top/about) — Tutorials and guides
--  **WeChat** — Scan QR code below to join our official group
+- ✅ **Daily Check-in** — Sign in daily for random credits, applicable to all models
 
 <div align="center">
 

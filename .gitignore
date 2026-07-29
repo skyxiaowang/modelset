@@ -46,3 +46,11 @@ illustrations.html
 technical-article.md
 skills-lock.json
 联系我-*.jpg
+
+# WeChat screenshots
+企业微信备份.jpg
+技术文档-wechat.jpg
+
+# Deploy directories
+modelset-deploy/
+prod/

@@ -144,15 +144,15 @@
         "name": "支持哪些 AI 模型？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "50+ 主流 AI 模型：Claude Fable 5/Sonnet 5/Sonnet 4.6/Sonnet 4.5、Claude Opus 4.8/4.7/4.6/4.5、Claude Haiku 4.5、GPT-4.1/GPT-4.1 Mini/o3、Gemini 2.5 Pro/Flash、DeepSeek V3、Qwen 2.5 Max、Mistral Large 2 等。"
+          "text": "50+ 主流 AI 模型：Claude Fable 5/Sonnet 5/Sonnet 4.6/Sonnet 4.5、Claude Opus 5/4.8/4.7/4.6/4.5、Claude Haiku 4.5、GPT-4.1/GPT-4.1 Mini/o3、Gemini 2.5 Pro/Flash、DeepSeek V3、Qwen 2.5 Max、Mistral Large 2 等。"
         }
       },
       {
         "@type": "Question",
-        "name": "邀请奖励是什么？",
+        "name": "邀请奖励是什么？额度没到账怎么办？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "每邀请一位新用户注册，你将获得 500 万额度，新用户将获得 50 万额度。邀请数量无上限，持续邀请即可永久免费使用所有模型。额度实时到账，无需任何操作。"
+          "text": "每邀请一位新用户注册，你将获得 500 万额度，新用户将获得 50 万额度。邀请数量无上限，持续邀请即可永久免费使用所有模型。额度实时到账，无需任何操作。如额度未自动到账，请添加微信 ccvibe2026（备注 modelSet）联系我们处理。"
         }
       },
       {
@@ -161,6 +161,30 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "兼容所有支持 OpenAI / Anthropic API 格式的客户端：Claude Code、Cursor、Codex、OpenClaw、Continue、LobeChat、NextChat 等。只需修改 base_url 和 API Key 即可无缝切换。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "如何加入微信社群？兑换码怎么用？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "添加微信 ccvibe2026（备注 modelSet）即可加入社群。每新加入 10 名会员，群内将发放兑换码，手慢无！兑换码可用于本平台所有模型。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "每日签到有什么用？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "每日签到可获得随机额度奖励，可用于平台所有模型。坚持签到，积少成多！"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "新用户 ￥1 购 $20 额度怎么参与？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "新用户登录后即可参与，￥1 可购买 $20 额度，有效期一个月，活动截至本月底。有需要的按需购买，超低价体验所有模型！"
         }
       }
     ]
@@ -192,6 +216,7 @@
       "itemListElement": [
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Claude Fable 5" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Claude Sonnet 5" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Claude Opus 5" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Claude Opus 4.8" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Claude Haiku 4.5" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "OpenAI GPT-4.1" } },
@@ -313,6 +338,44 @@
     .nav-link:hover { color: var(--text-primary); background: rgba(0,0,0,0.04); }
     .nav-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
     .nav-cta { padding: 8px 16px; font-size: 13px; }
+
+    /* ====== LANG DROPDOWN ====== */
+    .lang-dropdown { position: relative; }
+    .lang-btn {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 6px 12px; font-size: 13px; font-weight: 600;
+      color: var(--text-secondary); background: var(--surface);
+      border: 1px solid var(--border); border-radius: 8px;
+      cursor: pointer; transition: all 0.2s; font-family: inherit;
+      white-space: nowrap;
+    }
+    .lang-btn:hover { color: var(--text-primary); border-color: var(--border-strong); }
+    .lang-btn svg { width: 12px; height: 12px; transition: transform 0.2s; }
+    .lang-dropdown.open .lang-btn svg { transform: rotate(180deg); }
+    .lang-menu {
+      position: absolute; top: calc(100% + 6px); right: 0;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 10px; padding: 4px;
+      box-shadow: var(--shadow-md);
+      opacity: 0; visibility: hidden;
+      transform: translateY(-6px);
+      transition: opacity 0.2s, transform 0.2s, visibility 0.2s;
+      z-index: 110; min-width: 120px;
+    }
+    .lang-dropdown.open .lang-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+    .lang-option {
+      display: flex; align-items: center; gap: 8px;
+      width: 100%; padding: 8px 12px;
+      font-size: 13px; font-weight: 500; color: var(--text-secondary);
+      background: none; border: none; border-radius: 6px;
+      cursor: pointer; transition: all 0.15s; text-align: left;
+      font-family: inherit;
+    }
+    .lang-option:hover { background: rgba(0,0,0,0.04); color: var(--text-primary); }
+    .lang-option.active { background: var(--accent-light); color: var(--accent); font-weight: 600; }
+    .lang-option-check { width: 14px; height: 14px; flex-shrink: 0; opacity: 0; }
+    .lang-option.active .lang-option-check { opacity: 1; }
+
     .nav-menu-btn {
       display: none; width: 44px; height: 44px;
       align-items: center; justify-content: center;
@@ -781,6 +844,59 @@
     .redeem-content h3 { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
     .redeem-content p { font-size: 13px; color: var(--text-secondary); line-height: 1.6; }
 
+    /* ====== PROMO BANNER (new user ¥1 offer) ====== */
+    .promo-section { padding: 0 0 40px; }
+    .promo-banner {
+      max-width: 680px; margin: 0 auto;
+      background: linear-gradient(135deg, rgba(196,117,90,0.08), rgba(196,117,90,0.03));
+      border: 2px solid rgba(196,117,90,0.2);
+      border-radius: var(--radius-lg);
+      padding: 24px 28px;
+      display: flex; align-items: center; gap: 20px;
+      position: relative; overflow: hidden;
+    }
+    .promo-banner::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: var(--accent-gradient);
+    }
+    .promo-icon {
+      flex-shrink: 0;
+      width: 52px; height: 52px; border-radius: 14px;
+      background: var(--accent-gradient);
+      color: white;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px;
+    }
+    .promo-content h3 { font-size: 17px; font-weight: 800; margin-bottom: 4px; }
+    .promo-content h3 .price-highlight { color: var(--accent); font-size: 22px; }
+    .promo-content p { font-size: 13px; color: var(--text-secondary); line-height: 1.6; }
+    .promo-tag {
+      display: inline-block;
+      font-size: 11px; font-weight: 700; color: white;
+      background: var(--accent); padding: 2px 10px;
+      border-radius: 999px; margin-bottom: 8px;
+    }
+
+    /* ====== DAILY CHECK-IN ====== */
+    .checkin-box {
+      max-width: 680px; margin: 40px auto 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px 28px;
+      display: flex; align-items: center; gap: 20px;
+    }
+    .checkin-icon {
+      flex-shrink: 0;
+      width: 48px; height: 48px; border-radius: 12px;
+      background: rgba(62,168,122,0.08);
+      color: var(--success);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .checkin-content h3 { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+    .checkin-content p { font-size: 13px; color: var(--text-secondary); line-height: 1.6; }
+
     /* ====== FAQ ====== */
     .faq-item {
       background: var(--surface); border: 1px solid var(--border);
@@ -807,7 +923,7 @@
     }
     .footer-grid {
       display: grid;
-      grid-template-columns: 2fr 1fr 1fr;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
       gap: 48px;
       margin-bottom: 40px;
     }
@@ -831,6 +947,24 @@
       text-align: center; font-size: 12px; color: var(--text-tertiary);
     }
 
+    /* ====== FOOTER QR CODES ====== */
+    .footer-qr { display: flex; flex-direction: column; gap: 10px; }
+    .footer-qr-grid {
+      display: flex; gap: 12px; flex-wrap: wrap;
+    }
+    .footer-qr-item { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+    .footer-qr-item img {
+      width: 100px; height: 100px; border-radius: 8px;
+      border: 1px solid var(--border); object-fit: cover;
+      transition: transform 0.2s, box-shadow 0.2s;
+      cursor: pointer;
+    }
+    .footer-qr-item img:hover { transform: scale(1.05); box-shadow: var(--shadow-md); }
+    .footer-qr-label {
+      font-size: 12px; font-weight: 600; color: var(--text-secondary);
+      text-align: center;
+    }
+
     /* ====== CTA ====== */
     .cta-section { padding: 40px 0 80px; }
     .cta-box {
@@ -849,6 +983,57 @@
       display: inline-flex; align-items: center; gap: 8px;
     }
     .btn-white:hover { background: var(--surface-hover); transform: translateY(-1px); }
+
+    /* ====== QR MODAL ====== */
+    .qr-modal {
+      position: fixed; inset: 0; z-index: 300;
+      display: flex; align-items: center; justify-content: center;
+      opacity: 0; visibility: hidden;
+      transition: opacity 0.3s, visibility 0.3s;
+    }
+    .qr-modal.open { opacity: 1; visibility: visible; }
+    .qr-modal-overlay {
+      position: absolute; inset: 0;
+      background: rgba(0,0,0,0.45);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+    }
+    .qr-modal-content {
+      position: relative;
+      background: var(--surface);
+      border-radius: var(--radius-xl);
+      padding: 40px 32px 32px;
+      text-align: center;
+      max-width: 380px; width: 90%;
+      box-shadow: 0 24px 80px rgba(0,0,0,0.15);
+      transform: translateY(16px) scale(0.96);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .qr-modal.open .qr-modal-content { transform: translateY(0) scale(1); }
+    .qr-modal-close {
+      position: absolute; top: 12px; right: 12px;
+      width: 36px; height: 36px; border-radius: 50%;
+      background: var(--bg-alt); border: none; cursor: pointer;
+      color: var(--text-secondary);
+      display: flex; align-items: center; justify-content: center;
+      transition: all 0.2s;
+    }
+    .qr-modal-close:hover { background: var(--border-strong); color: var(--text-primary); }
+    .qr-modal-title {
+      font-size: 20px; font-weight: 800; margin-bottom: 4px;
+      letter-spacing: -0.02em;
+    }
+    .qr-modal-sub {
+      font-size: 13px; color: var(--text-secondary); margin-bottom: 20px;
+    }
+    .qr-modal-img {
+      width: 240px; height: 240px; border-radius: var(--radius-lg);
+      border: 1px solid var(--border); object-fit: cover;
+      margin-bottom: 16px;
+    }
+    .qr-modal-tip {
+      font-size: 12px; color: var(--text-tertiary); line-height: 1.6;
+    }
 
     /* ====== MOBILE ====== */
     @media (max-width: 768px) {
@@ -884,6 +1069,8 @@
       .reward-connector { display: none; }
       .free-forever { flex-direction: column; text-align: center; }
       .redeem-box { flex-direction: column; text-align: center; }
+      .promo-banner { flex-direction: column; text-align: center; }
+      .checkin-box { flex-direction: column; text-align: center; }
       .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
       .hero { padding: 48px 0 40px; }
       .hero-sub { font-size: 16px; }
@@ -891,6 +1078,8 @@
       .section { padding: 72px 0; }
       .reward-showcase { padding: 28px 20px; }
       .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .footer-qr-grid { justify-content: center; }
+      .qr-modal-img { width: 200px; height: 200px; }
     }
     @media (max-width: 480px) {
       .nope-grid { grid-template-columns: 1fr; }
@@ -924,11 +1113,23 @@
         <a href="#faq" class="nav-link" data-en="FAQ" data-zh="FAQ">FAQ</a>
       </nav>
       <div class="nav-right">
-        <div class="lang-switcher" role="group" aria-label="Language">
-          <button type="button" class="lang-btn active" data-lang="en">EN</button>
-          <button type="button" class="lang-btn" data-lang="zh">中文</button>
+        <div class="lang-dropdown" id="langDropdown">
+          <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+            <span id="langLabel">中文</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="lang-menu" id="langMenu" role="menu">
+            <button type="button" class="lang-option active" data-lang="zh" role="menuitem">
+              <svg class="lang-option-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              中文
+            </button>
+            <button type="button" class="lang-option" data-lang="en" role="menuitem">
+              <svg class="lang-option-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              English
+            </button>
+          </div>
         </div>
-        <a href="https://ai.modelset.top/login" class="btn btn-primary nav-cta">Get API Key</a>
+        <a href="https://modelset.top/login" class="btn btn-primary nav-cta" data-zh="获取 API Key" data-en="Get API Key">获取 API Key</a>
         <button class="nav-menu-btn" id="navMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
@@ -942,18 +1143,24 @@
       <div class="container">
         <div class="hero-grid">
           <div>
-            <div class="hero-badge reveal">
-              <span class="hero-badge-dot"></span>
-              claude-fable-5 · 全面支持
+            <div style="display:flex;gap:8px;flex-wrap:wrap;" class="reveal">
+              <div class="hero-badge" style="margin-bottom:0;">
+                <span class="hero-badge-dot"></span>
+                <span data-zh="claude-fable-5 · 全面支持" data-en="claude-fable-5 · Fully Supported">claude-fable-5 · 全面支持</span>
+              </div>
+              <div class="hero-badge" style="margin-bottom:0;background:rgba(62,168,122,0.08);color:var(--success);border-color:rgba(62,168,122,0.15);">
+                <span class="hero-badge-dot" style="background:var(--success);"></span>
+                <span data-zh="claude-opus-5 · 新上线" data-en="claude-opus-5 · New">claude-opus-5 · 新上线</span>
+              </div>
             </div>
-            <h1 class="reveal reveal-delay-1">一个 API Key<br><span>畅享全球顶尖模型</span></h1>
-            <p class="hero-sub reveal reveal-delay-2">ModelSet 聚合全球最强 AI 模型，以最低价、最稳定的方式为你提供 API 服务。支持 Claude Code、Codex、OpenClaw 等主流客户端。</p>
+            <h1 class="reveal reveal-delay-1" data-zh="一个 API Key<br>畅享全球顶尖模型" data-en="One API Key<br>Access Top Global Models">一个 API Key<br><span>畅享全球顶尖模型</span></h1>
+            <p class="hero-sub reveal reveal-delay-2" data-zh="ModelSet 聚合全球最强 AI 模型，以最低价、最稳定的方式为你提供 API 服务。支持 Claude Code、Codex、OpenClaw 等主流客户端。" data-en="ModelSet aggregates the world's top AI models at the lowest price and highest stability. Works with Claude Code, Codex, OpenClaw and more.">ModelSet 聚合全球最强 AI 模型，以最低价、最稳定的方式为你提供 API 服务。支持 Claude Code、Codex、OpenClaw 等主流客户端。</p>
             <div class="hero-actions reveal reveal-delay-3">
-              <a href="https://ai.modelset.top/login" class="btn btn-primary">
+              <a href="https://modelset.top/login" class="btn btn-primary">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-                免费获取 API Key
+                <span data-zh="免费获取 API Key" data-en="Get Free API Key">免费获取 API Key</span>
               </a>
-              <a href="#pricing" class="btn btn-ghost">没有套路</a>
+              <a href="#pricing" class="btn btn-ghost" data-zh="没有套路" data-en="No Surprises">没有套路</a>
             </div>
           </div>
 
@@ -965,15 +1172,15 @@
               <span class="terminal-title">~ terminal</span>
               <button class="terminal-copy" id="terminalCopy" aria-label="复制配置命令">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
-                复制
+                <span data-zh="复制" data-en="Copy">复制</span>
               </button>
             </div>
             <div class="terminal-body">
-              <div><span class="comment"># 配置环境变量</span></div>
+              <div><span class="comment" data-zh="# 配置环境变量" data-en="# Configure environment variables"># 配置环境变量</span></div>
               <div><span class="prompt">$ </span><span class="cmd">export </span><span class="flag">ANTHROPIC_BASE_URL</span><span class="cmd">=</span><span class="str">"https://ai.modelset.top"</span></div>
               <div><span class="prompt">$ </span><span class="cmd">export </span><span class="flag">ANTHROPIC_AUTH_TOKEN</span><span class="cmd">=</span><span class="str">"sk-xxxx"</span></div>
               <br>
-              <div><span class="comment"># 开始使用</span></div>
+              <div><span class="comment" data-zh="# 开始使用" data-en="# Start using"># 开始使用</span></div>
               <div><span class="prompt">$ </span><span class="cmd">claude</span></div>
               <br>
               <div><span class="comment"># ModelSet · 100K+ developers · 50+ models</span></div>
@@ -989,19 +1196,19 @@
         <div class="stats-grid">
           <div class="stat-item reveal">
             <div class="stat-value">100<span>K+</span></div>
-            <div class="stat-label">全球开发者</div>
+            <div class="stat-label" data-zh="全球开发者" data-en="Global Developers">全球开发者</div>
           </div>
           <div class="stat-item reveal reveal-delay-1">
             <div class="stat-value">50<span>+</span></div>
-            <div class="stat-label">接入模型数</div>
+            <div class="stat-label" data-zh="接入模型数" data-en="AI Models">接入模型数</div>
           </div>
           <div class="stat-item reveal reveal-delay-2">
             <div class="stat-value">99.9<span>%</span></div>
-            <div class="stat-label">服务可用性</div>
+            <div class="stat-label" data-zh="服务可用性" data-en="Uptime">服务可用性</div>
           </div>
           <div class="stat-item reveal reveal-delay-3">
             <div class="stat-value">&lt;100<span>ms</span></div>
-            <div class="stat-label">平均响应延迟</div>
+            <div class="stat-label" data-zh="平均响应延迟" data-en="Avg Latency">平均响应延迟</div>
           </div>
         </div>
       </div>
@@ -1011,9 +1218,9 @@
     <section class="section" id="features">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-eyebrow">核心优势</span>
-          <h2>为什么选择 ModelSet</h2>
-          <p>让每一位开发者都能以最低成本使用全球最顶尖的 AI 模型</p>
+          <span class="section-eyebrow" data-zh="核心优势" data-en="Core Advantages">核心优势</span>
+          <h2 data-zh="为什么选择 ModelSet" data-en="Why ModelSet?">为什么选择 ModelSet</h2>
+          <p data-zh="让每一位开发者都能以最低成本使用全球最顶尖的 AI 模型" data-en="Empowering every developer with the world's top AI models at the lowest cost">让每一位开发者都能以最低成本使用全球最顶尖的 AI 模型</p>
         </div>
 
         <div class="features-row-1">
@@ -1022,21 +1229,21 @@
               <div class="feature-icon">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
               </div>
-              <h3>极致速度</h3>
-              <p>全球多地节点，智能路由策略，平均响应低于 100ms。多地容灾自动切换，关键时刻不掉链子。</p>
+              <h3 data-zh="极致速度" data-en="Blazing Fast">极致速度</h3>
+              <p data-zh="全球多地节点，智能路由策略，平均响应低于 100ms。多地容灾自动切换，关键时刻不掉链子。" data-en="Global edge nodes with smart routing, avg response under 100ms. Multi-region failover that never lets you down.">全球多地节点，智能路由策略，平均响应低于 100ms。多地容灾自动切换，关键时刻不掉链子。</p>
             </div>
             <div class="feature-metrics">
               <div class="metric">
                 <div class="metric-value">&lt;100<span>ms</span></div>
-                <div class="metric-label">平均响应</div>
+                <div class="metric-label" data-zh="平均响应" data-en="Avg Response">平均响应</div>
               </div>
               <div class="metric">
-                <div class="metric-value">6<span> 地</span></div>
-                <div class="metric-label">全球节点</div>
+                <div class="metric-value">6<span data-zh=" 地" data-en=" Nodes"> 地</span></div>
+                <div class="metric-label" data-zh="全球节点" data-en="Global Nodes">全球节点</div>
               </div>
               <div class="metric">
                 <div class="metric-value">99.9<span>%</span></div>
-                <div class="metric-label">可用性</div>
+                <div class="metric-label" data-zh="可用性" data-en="Uptime">可用性</div>
               </div>
             </div>
           </div>
@@ -1044,8 +1251,8 @@
             <div class="feature-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
-            <h3>稳定可靠</h3>
-            <p>99.9% 可用性，多链路冗余，关键时刻不掉线</p>
+            <h3 data-zh="稳定可靠" data-en="Rock Solid">稳定可靠</h3>
+            <p data-zh="99.9% 可用性，多链路冗余，关键时刻不掉线" data-en="99.9% uptime, multi-link redundancy, always there when it matters">99.9% 可用性，多链路冗余，关键时刻不掉线</p>
           </div>
         </div>
 
@@ -1054,22 +1261,22 @@
             <div class="feature-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
             </div>
-            <h3>超低价格</h3>
-            <p>行业最低价格，cc-max分组仅2x倍率</p>
+            <h3 data-zh="超低价格" data-en="Lowest Price">超低价格</h3>
+            <p data-zh="行业最低价格，cc-max分组仅2x倍率" data-en="Industry-lowest pricing, cc-max group at only 2x rate">行业最低价格，cc-max分组仅2x倍率</p>
           </div>
           <div class="card feature-card reveal reveal-delay-1">
             <div class="feature-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
             </div>
-            <h3>全球覆盖</h3>
-            <p>50+ 主流 AI 模型，一站式 API，无需切换平台</p>
+            <h3 data-zh="全球覆盖" data-en="Global Coverage">全球覆盖</h3>
+            <p data-zh="50+ 主流 AI 模型，一站式 API，无需切换平台" data-en="50+ top AI models, one unified API, no platform switching">50+ 主流 AI 模型，一站式 API，无需切换平台</p>
           </div>
           <div class="card feature-card reveal reveal-delay-2">
             <div class="feature-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
             </div>
-            <h3>开发者友好</h3>
-            <p>兼容 OpenAI / Anthropic 格式，一行配置切换</p>
+            <h3 data-zh="开发者友好" data-en="Dev Friendly">开发者友好</h3>
+            <p data-zh="兼容 OpenAI / Anthropic 格式，一行配置切换" data-en="Compatible with OpenAI / Anthropic formats, one config to switch">兼容 OpenAI / Anthropic 格式，一行配置切换</p>
           </div>
         </div>
       </div>
@@ -1079,17 +1286,16 @@
     <section class="section models-section" id="models">
       <div class="container">
         <div class="models-header reveal">
-          <span class="section-eyebrow">模型矩阵</span>
-          <h2>全球顶尖模型，一站接入</h2>
-          <p>一个 API Key 调用全部能力，支持 50+ 主流模型</p>
+          <span class="section-eyebrow" data-zh="模型矩阵" data-en="Models">模型矩阵</span>
+          <h2 data-zh="全球顶尖模型，一站接入" data-en="Top Global Models, One API">全球顶尖模型，一站接入</h2>
+          <p data-zh="一个 API Key 调用全部能力，支持 50+ 主流模型" data-en="One API Key for all, 50+ models supported">一个 API Key 调用全部能力，支持 50+ 主流模型</p>
         </div>
 
         <div class="model-tabs reveal">
-          <button type="button" class="model-tab active" data-provider="all" aria-pressed="true">全部</button>
-          <button type="button" class="model-tab" data-provider="anthropic" aria-pressed="false">Anthropic</button>
+          <button type="button" class="model-tab active" data-provider="anthropic" aria-pressed="true">Anthropic</button>
           <button type="button" class="model-tab" data-provider="openai" aria-pressed="false">OpenAI</button>
           <button type="button" class="model-tab" data-provider="google" aria-pressed="false">Google</button>
-          <button type="button" class="model-tab" data-provider="other" aria-pressed="false">国产模型</button>
+          <button type="button" class="model-tab" data-provider="other" aria-pressed="false" data-zh="国产模型" data-en="Domestic">国产模型</button>
         </div>
 
         <div class="models-grid">
@@ -1099,14 +1305,32 @@
               <div>
                 <div class="model-desc-row">
                   <h4>Claude Fable 5</h4>
-                  <span class="status-badge available">已开通</span>
+                  <span class="status-badge available" data-zh="已开通" data-en="Available">已开通</span>
                 </div>
-                <div class="model-desc">Claude 5 家族全新模型，融合创意与推理，全面支持多模态与长上下文</div>
+                <div class="model-desc" data-zh="Claude 5 家族全新模型，融合创意与推理，全面支持多模态与长上下文" data-en="All-new Claude 5 family model, blending creativity and reasoning with full multimodal and long-context support">Claude 5 家族全新模型，融合创意与推理，全面支持多模态与长上下文</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag hot">创意写作</span>
-                  <span class="scenario-tag">推理</span>
-                  <span class="scenario-tag">多模态</span>
-                  <span class="scenario-tag">长上下文</span>
+                  <span class="scenario-tag hot" data-zh="创意写作" data-en="Creative Writing">创意写作</span>
+                  <span class="scenario-tag" data-zh="推理" data-en="Reasoning">推理</span>
+                  <span class="scenario-tag" data-zh="多模态" data-en="Multimodal">多模态</span>
+                  <span class="scenario-tag" data-zh="长上下文" data-en="Long Context">长上下文</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="model-item hot reveal" data-provider="anthropic">
+            <div class="model-info">
+              <div class="model-icon anthropic">A</div>
+              <div>
+                <div class="model-desc-row">
+                  <h4>Claude Opus 5</h4>
+                  <span class="status-badge available" data-zh="已开通" data-en="Available">已开通</span>
+                </div>
+                <div class="model-desc" data-zh="Anthropic 最强推理旗舰，全面超越 Opus 4.8，在复杂科学计算、数学、代码及多模态推理上达到新高度" data-en="Anthropic's strongest reasoning flagship, surpassing Opus 4.8 across complex scientific computing, math, code and multimodal reasoning">Anthropic 最强推理旗舰，全面超越 Opus 4.8，在复杂科学计算、数学、代码及多模态推理上达到新高度</div>
+                <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
+                  <span class="scenario-tag hot" data-zh="深度推理" data-en="Deep Reasoning">深度推理</span>
+                  <span class="scenario-tag hot" data-zh="科学计算" data-en="Scientific Computing">科学计算</span>
+                  <span class="scenario-tag" data-zh="代码生成" data-en="Code Generation">代码生成</span>
+                  <span class="scenario-tag" data-zh="多模态" data-en="Multimodal">多模态</span>
                 </div>
               </div>
             </div>
@@ -1117,14 +1341,14 @@
               <div>
                 <div class="model-desc-row">
                   <h4>Claude Sonnet 5</h4>
-                  <span class="status-badge available">已开通</span>
+                  <span class="status-badge available" data-zh="已开通" data-en="Available">已开通</span>
                 </div>
-                <div class="model-desc">最新旗舰编码模型，超越 Sonnet 4，全任务域性能大幅提升</div>
+                <div class="model-desc" data-zh="最新旗舰编码模型，超越 Sonnet 4，全任务域性能大幅提升" data-en="Latest flagship coding model, surpassing Sonnet 4 with major performance gains across all tasks">最新旗舰编码模型，超越 Sonnet 4，全任务域性能大幅提升</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag hot">编码</span>
-                  <span class="scenario-tag">Agent 任务</span>
-                  <span class="scenario-tag">多模态</span>
-                  <span class="scenario-tag">长上下文</span>
+                  <span class="scenario-tag hot" data-zh="编码" data-en="Coding">编码</span>
+                  <span class="scenario-tag" data-zh="Agent 任务" data-en="Agent Tasks">Agent 任务</span>
+                  <span class="scenario-tag" data-zh="多模态" data-en="Multimodal">多模态</span>
+                  <span class="scenario-tag" data-zh="长上下文" data-en="Long Context">长上下文</span>
                 </div>
               </div>
             </div>
@@ -1135,14 +1359,14 @@
               <div>
                 <div class="model-desc-row">
                   <h4>Claude Sonnet 4.6</h4>
-                  <span class="status-badge available">已开通</span>
+                  <span class="status-badge available" data-zh="已开通" data-en="Available">已开通</span>
                 </div>
-                <div class="model-desc">增强版 Sonnet 系列，编码与推理能力全面提升</div>
+                <div class="model-desc" data-zh="增强版 Sonnet 系列，编码与推理能力全面提升" data-en="Enhanced Sonnet series with comprehensive coding and reasoning improvements">增强版 Sonnet 系列，编码与推理能力全面提升</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag hot">编码</span>
-                  <span class="scenario-tag">推理</span>
-                  <span class="scenario-tag">Agent 任务</span>
-                  <span class="scenario-tag">内容创作</span>
+                  <span class="scenario-tag hot" data-zh="编码" data-en="Coding">编码</span>
+                  <span class="scenario-tag" data-zh="推理" data-en="Reasoning">推理</span>
+                  <span class="scenario-tag" data-zh="Agent 任务" data-en="Agent Tasks">Agent 任务</span>
+                  <span class="scenario-tag" data-zh="内容创作" data-en="Content Creation">内容创作</span>
                 </div>
               </div>
             </div>
@@ -1153,13 +1377,13 @@
               <div>
                 <div class="model-desc-row">
                   <h4>Claude Sonnet 4.5</h4>
-                  <span class="status-badge available">已开通</span>
+                  <span class="status-badge available" data-zh="已开通" data-en="Available">已开通</span>
                 </div>
-                <div class="model-desc">经典 Sonnet 系列，速度与质量平衡的理想选择</div>
+                <div class="model-desc" data-zh="经典 Sonnet 系列，速度与质量平衡的理想选择" data-en="Classic Sonnet series, ideal balance of speed and quality">经典 Sonnet 系列，速度与质量平衡的理想选择</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag">编码</span>
-                  <span class="scenario-tag">数学推理</span>
-                  <span class="scenario-tag">研究分析</span>
+                  <span class="scenario-tag" data-zh="编码" data-en="Coding">编码</span>
+                  <span class="scenario-tag" data-zh="数学推理" data-en="Math Reasoning">数学推理</span>
+                  <span class="scenario-tag" data-zh="研究分析" data-en="Research & Analysis">研究分析</span>
                 </div>
               </div>
             </div>
@@ -1170,13 +1394,13 @@
               <div>
                 <div class="model-desc-row">
                   <h4>Claude Opus 4.8</h4>
-                  <span class="status-badge available">已开通</span>
+                  <span class="status-badge available" data-zh="已开通" data-en="Available">已开通</span>
                 </div>
-                <div class="model-desc">最强推理旗舰，处理最复杂的科学计算、数学和代码难题</div>
+                <div class="model-desc" data-zh="最强推理旗舰，处理最复杂的科学计算、数学和代码难题" data-en="Top reasoning flagship, handling the most complex scientific computing, math and code challenges">最强推理旗舰，处理最复杂的科学计算、数学和代码难题</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag">科学计算</span>
-                  <span class="scenario-tag">深度推理</span>
-                  <span class="scenario-tag">策略分析</span>
+                  <span class="scenario-tag" data-zh="科学计算" data-en="Scientific Computing">科学计算</span>
+                  <span class="scenario-tag" data-zh="深度推理" data-en="Deep Reasoning">深度推理</span>
+                  <span class="scenario-tag" data-zh="策略分析" data-en="Strategic Analysis">策略分析</span>
                 </div>
               </div>
             </div>
@@ -1187,13 +1411,13 @@
               <div>
                 <div class="model-desc-row">
                   <h4>Claude Opus 4.7</h4>
-                  <span class="status-badge available">已开通</span>
+                  <span class="status-badge available" data-zh="已开通" data-en="Available">已开通</span>
                 </div>
-                <div class="model-desc">上一代推理旗舰，擅长复杂分析与长链任务</div>
+                <div class="model-desc" data-zh="上一代推理旗舰，擅长复杂分析与长链任务" data-en="Previous-gen reasoning flagship, excels at complex analysis and long-chain tasks">上一代推理旗舰，擅长复杂分析与长链任务</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag">深度推理</span>
-                  <span class="scenario-tag">数据分析</span>
-                  <span class="scenario-tag">研究</span>
+                  <span class="scenario-tag" data-zh="深度推理" data-en="Deep Reasoning">深度推理</span>
+                  <span class="scenario-tag" data-zh="数据分析" data-en="Data Analysis">数据分析</span>
+                  <span class="scenario-tag" data-zh="研究" data-en="Research">研究</span>
                 </div>
               </div>
             </div>
@@ -1204,13 +1428,13 @@
               <div>
                 <div class="model-desc-row">
                   <h4>Claude Opus 4.6</h4>
-                  <span class="status-badge available">已开通</span>
+                  <span class="status-badge available" data-zh="已开通" data-en="Available">已开通</span>
                 </div>
-                <div class="model-desc">Opus 系列进化版，平衡深度与效率</div>
+                <div class="model-desc" data-zh="Opus 系列进化版，平衡深度与效率" data-en="Evolved Opus series, balancing depth and efficiency">Opus 系列进化版，平衡深度与效率</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag">复杂推理</span>
-                  <span class="scenario-tag">策略分析</span>
-                  <span class="scenario-tag">长文本</span>
+                  <span class="scenario-tag" data-zh="复杂推理" data-en="Complex Reasoning">复杂推理</span>
+                  <span class="scenario-tag" data-zh="策略分析" data-en="Strategic Analysis">策略分析</span>
+                  <span class="scenario-tag" data-zh="长文本" data-en="Long Text">长文本</span>
                 </div>
               </div>
             </div>
@@ -1221,13 +1445,13 @@
               <div>
                 <div class="model-desc-row">
                   <h4>Claude Opus 4.5</h4>
-                  <span class="status-badge available">已开通</span>
+                  <span class="status-badge available" data-zh="已开通" data-en="Available">已开通</span>
                 </div>
-                <div class="model-desc">经典 Opus 模型，适合深度分析与科研场景</div>
+                <div class="model-desc" data-zh="经典 Opus 模型，适合深度分析与科研场景" data-en="Classic Opus model, ideal for deep analysis and research scenarios">经典 Opus 模型，适合深度分析与科研场景</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag">科研</span>
-                  <span class="scenario-tag">分析</span>
-                  <span class="scenario-tag">内容创作</span>
+                  <span class="scenario-tag" data-zh="科研" data-en="Research">科研</span>
+                  <span class="scenario-tag" data-zh="分析" data-en="Analysis">分析</span>
+                  <span class="scenario-tag" data-zh="内容创作" data-en="Content Creation">内容创作</span>
                 </div>
               </div>
             </div>
@@ -1238,186 +1462,186 @@
               <div>
                 <div class="model-desc-row">
                   <h4>Claude Haiku 4.5</h4>
-                  <span class="status-badge available">已开通</span>
+                  <span class="status-badge available" data-zh="已开通" data-en="Available">已开通</span>
                 </div>
-                <div class="model-desc">极速轻量模型，适合实时对话、简单分类和快速文本处理</div>
+                <div class="model-desc" data-zh="极速轻量模型，适合实时对话、简单分类和快速文本处理" data-en="Ultra-fast lightweight model, ideal for real-time chat, simple classification and quick text processing">极速轻量模型，适合实时对话、简单分类和快速文本处理</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag">实时对话</span>
-                  <span class="scenario-tag">文本分类</span>
-                  <span class="scenario-tag">快速提取</span>
+                  <span class="scenario-tag" data-zh="实时对话" data-en="Real-time Chat">实时对话</span>
+                  <span class="scenario-tag" data-zh="文本分类" data-en="Text Classification">文本分类</span>
+                  <span class="scenario-tag" data-zh="快速提取" data-en="Quick Extraction">快速提取</span>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="model-item reveal" data-provider="openai">
+          <div class="model-item reveal" data-provider="openai" style="display:none">
             <div class="model-info">
               <div class="model-icon openai">O</div>
               <div>
                 <div class="model-desc-row">
                   <h4>GPT-4.1</h4>
-                  <span class="status-badge coming-soon">接入中</span>
+                  <span class="status-badge coming-soon" data-zh="接入中" data-en="Coming Soon">接入中</span>
                 </div>
-                <div class="model-desc">旗舰多模态模型，擅长指令遵循、创意写作和复杂任务编排</div>
+                <div class="model-desc" data-zh="旗舰多模态模型，擅长指令遵循、创意写作和复杂任务编排" data-en="Flagship multimodal model, excels at instruction following, creative writing and complex task orchestration">旗舰多模态模型，擅长指令遵循、创意写作和复杂任务编排</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag">多模态</span>
-                  <span class="scenario-tag">创意写作</span>
-                  <span class="scenario-tag">任务编排</span>
+                  <span class="scenario-tag" data-zh="多模态" data-en="Multimodal">多模态</span>
+                  <span class="scenario-tag" data-zh="创意写作" data-en="Creative Writing">创意写作</span>
+                  <span class="scenario-tag" data-zh="任务编排" data-en="Task Orchestration">任务编排</span>
                 </div>
               </div>
             </div>
-            <div class="coming-overlay"><span>接入中</span></div>
+            <div class="coming-overlay"><span data-zh="接入中" data-en="Coming Soon">接入中</span></div>
           </div>
-          <div class="model-item reveal" data-provider="openai">
+          <div class="model-item reveal" data-provider="openai" style="display:none">
             <div class="model-info">
               <div class="model-icon openai">O</div>
               <div>
                 <div class="model-desc-row">
                   <h4>o3</h4>
-                  <span class="status-badge coming-soon">接入中</span>
+                  <span class="status-badge coming-soon" data-zh="接入中" data-en="Coming Soon">接入中</span>
                 </div>
-                <div class="model-desc">深度推理引擎，擅长数学证明、逻辑推理和分步问题求解</div>
+                <div class="model-desc" data-zh="深度推理引擎，擅长数学证明、逻辑推理和分步问题求解" data-en="Deep reasoning engine, excels at mathematical proofs, logical reasoning and step-by-step problem solving">深度推理引擎，擅长数学证明、逻辑推理和分步问题求解</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag">数学证明</span>
-                  <span class="scenario-tag">逻辑推理</span>
-                  <span class="scenario-tag">问题求解</span>
+                  <span class="scenario-tag" data-zh="数学证明" data-en="Math Proofs">数学证明</span>
+                  <span class="scenario-tag" data-zh="逻辑推理" data-en="Logical Reasoning">逻辑推理</span>
+                  <span class="scenario-tag" data-zh="问题求解" data-en="Problem Solving">问题求解</span>
                 </div>
               </div>
             </div>
-            <div class="coming-overlay"><span>接入中</span></div>
+            <div class="coming-overlay"><span data-zh="接入中" data-en="Coming Soon">接入中</span></div>
           </div>
-          <div class="model-item reveal" data-provider="openai">
+          <div class="model-item reveal" data-provider="openai" style="display:none">
             <div class="model-info">
               <div class="model-icon openai">O</div>
               <div>
                 <div class="model-desc-row">
                   <h4>GPT-4.1 Mini</h4>
-                  <span class="status-badge coming-soon">接入中</span>
+                  <span class="status-badge coming-soon" data-zh="接入中" data-en="Coming Soon">接入中</span>
                 </div>
-                <div class="model-desc">轻量高效模型，性价比高，适合日常对话和文本处理</div>
+                <div class="model-desc" data-zh="轻量高效模型，性价比高，适合日常对话和文本处理" data-en="Lightweight and efficient model, great value, ideal for daily chat and text processing">轻量高效模型，性价比高，适合日常对话和文本处理</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag">日常对话</span>
-                  <span class="scenario-tag">翻译</span>
-                  <span class="scenario-tag">摘要生成</span>
+                  <span class="scenario-tag" data-zh="日常对话" data-en="Daily Chat">日常对话</span>
+                  <span class="scenario-tag" data-zh="翻译" data-en="Translation">翻译</span>
+                  <span class="scenario-tag" data-zh="摘要生成" data-en="Summarization">摘要生成</span>
                 </div>
               </div>
             </div>
-            <div class="coming-overlay"><span>接入中</span></div>
+            <div class="coming-overlay"><span data-zh="接入中" data-en="Coming Soon">接入中</span></div>
           </div>
-          <div class="model-item reveal" data-provider="openai">
+          <div class="model-item reveal" data-provider="openai" style="display:none">
             <div class="model-info">
               <div class="model-icon openai">O</div>
               <div>
                 <div class="model-desc-row">
                   <h4>DALL·E 3</h4>
-                  <span class="status-badge coming-soon">接入中</span>
+                  <span class="status-badge coming-soon" data-zh="接入中" data-en="Coming Soon">接入中</span>
                 </div>
-                <div class="model-desc">文生图模型，根据自然语言描述生成高质量图像</div>
+                <div class="model-desc" data-zh="文生图模型，根据自然语言描述生成高质量图像" data-en="Text-to-image model, generating high-quality images from natural language descriptions">文生图模型，根据自然语言描述生成高质量图像</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag">图像生成</span>
-                  <span class="scenario-tag">创意设计</span>
+                  <span class="scenario-tag" data-zh="图像生成" data-en="Image Generation">图像生成</span>
+                  <span class="scenario-tag" data-zh="创意设计" data-en="Creative Design">创意设计</span>
                 </div>
               </div>
             </div>
-            <div class="coming-overlay"><span>接入中</span></div>
+            <div class="coming-overlay"><span data-zh="接入中" data-en="Coming Soon">接入中</span></div>
           </div>
 
-          <div class="model-item reveal" data-provider="google">
+          <div class="model-item reveal" data-provider="google" style="display:none">
             <div class="model-info">
               <div class="model-icon google">G</div>
               <div>
                 <div class="model-desc-row">
                   <h4>Gemini 2.5 Pro</h4>
-                  <span class="status-badge coming-soon">接入中</span>
+                  <span class="status-badge coming-soon" data-zh="接入中" data-en="Coming Soon">接入中</span>
                 </div>
-                <div class="model-desc">超长上下文窗口，擅长文档理解、代码分析和大规模数据处理</div>
+                <div class="model-desc" data-zh="超长上下文窗口，擅长文档理解、代码分析和大规模数据处理" data-en="Ultra-long context window, excels at document understanding, code analysis and large-scale data processing">超长上下文窗口，擅长文档理解、代码分析和大规模数据处理</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag">长文档</span>
-                  <span class="scenario-tag">代码分析</span>
-                  <span class="scenario-tag">大数据</span>
+                  <span class="scenario-tag" data-zh="长文档" data-en="Long Documents">长文档</span>
+                  <span class="scenario-tag" data-zh="代码分析" data-en="Code Analysis">代码分析</span>
+                  <span class="scenario-tag" data-zh="大数据" data-en="Big Data">大数据</span>
                 </div>
               </div>
             </div>
-            <div class="coming-overlay"><span>接入中</span></div>
+            <div class="coming-overlay"><span data-zh="接入中" data-en="Coming Soon">接入中</span></div>
           </div>
-          <div class="model-item reveal" data-provider="google">
+          <div class="model-item reveal" data-provider="google" style="display:none">
             <div class="model-info">
               <div class="model-icon google">G</div>
               <div>
                 <div class="model-desc-row">
                   <h4>Gemini 2.5 Flash</h4>
-                  <span class="status-badge coming-soon">接入中</span>
+                  <span class="status-badge coming-soon" data-zh="接入中" data-en="Coming Soon">接入中</span>
                 </div>
-                <div class="model-desc">极速推理模型，低延迟高吞吐，适合批量处理和实时应用</div>
+                <div class="model-desc" data-zh="极速推理模型，低延迟高吞吐，适合批量处理和实时应用" data-en="Ultra-fast reasoning model, low latency and high throughput, ideal for batch processing and real-time applications">极速推理模型，低延迟高吞吐，适合批量处理和实时应用</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag">批量处理</span>
-                  <span class="scenario-tag">实时应用</span>
-                  <span class="scenario-tag">分类</span>
+                  <span class="scenario-tag" data-zh="批量处理" data-en="Batch Processing">批量处理</span>
+                  <span class="scenario-tag" data-zh="实时应用" data-en="Real-time Apps">实时应用</span>
+                  <span class="scenario-tag" data-zh="分类" data-en="Classification">分类</span>
                 </div>
               </div>
             </div>
-            <div class="coming-overlay"><span>接入中</span></div>
+            <div class="coming-overlay"><span data-zh="接入中" data-en="Coming Soon">接入中</span></div>
           </div>
 
-          <div class="model-item reveal" data-provider="other">
+          <div class="model-item reveal" data-provider="other" style="display:none">
             <div class="model-info">
               <div class="model-icon deepseek">D</div>
               <div>
                 <div class="model-desc-row">
                   <h4>DeepSeek V3</h4>
-                  <span class="status-badge coming-soon">接入中</span>
+                  <span class="status-badge coming-soon" data-zh="接入中" data-en="Coming Soon">接入中</span>
                 </div>
-                <div class="model-desc">中文优化最强开源模型，适合中文语境下的创作与编码</div>
+                <div class="model-desc" data-zh="中文优化最强开源模型，适合中文语境下的创作与编码" data-en="Top open-source model optimized for Chinese, ideal for Chinese-language creation and coding">中文优化最强开源模型，适合中文语境下的创作与编码</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag">中文创作</span>
-                  <span class="scenario-tag">代码生成</span>
-                  <span class="scenario-tag">知识问答</span>
+                  <span class="scenario-tag" data-zh="中文创作" data-en="Chinese Writing">中文创作</span>
+                  <span class="scenario-tag" data-zh="代码生成" data-en="Code Generation">代码生成</span>
+                  <span class="scenario-tag" data-zh="知识问答" data-en="Knowledge Q&A">知识问答</span>
                 </div>
               </div>
             </div>
-            <div class="coming-overlay"><span>接入中</span></div>
+            <div class="coming-overlay"><span data-zh="接入中" data-en="Coming Soon">接入中</span></div>
           </div>
-          <div class="model-item reveal" data-provider="other">
+          <div class="model-item reveal" data-provider="other" style="display:none">
             <div class="model-info">
               <div class="model-icon qwen">Q</div>
               <div>
                 <div class="model-desc-row">
                   <h4>Qwen 2.5 Max</h4>
-                  <span class="status-badge coming-soon">接入中</span>
+                  <span class="status-badge coming-soon" data-zh="接入中" data-en="Coming Soon">接入中</span>
                 </div>
-                <div class="model-desc">阿里旗舰大模型，擅长多语言理解、代码生成和商业分析</div>
+                <div class="model-desc" data-zh="阿里旗舰大模型，擅长多语言理解、代码生成和商业分析" data-en="Alibaba's flagship model, excels at multilingual understanding, code generation and business analysis">阿里旗舰大模型，擅长多语言理解、代码生成和商业分析</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag">商业分析</span>
-                  <span class="scenario-tag">多语言</span>
-                  <span class="scenario-tag">代码生成</span>
+                  <span class="scenario-tag" data-zh="商业分析" data-en="Business Analysis">商业分析</span>
+                  <span class="scenario-tag" data-zh="多语言" data-en="Multilingual">多语言</span>
+                  <span class="scenario-tag" data-zh="代码生成" data-en="Code Generation">代码生成</span>
                 </div>
               </div>
             </div>
-            <div class="coming-overlay"><span>接入中</span></div>
+            <div class="coming-overlay"><span data-zh="接入中" data-en="Coming Soon">接入中</span></div>
           </div>
-          <div class="model-item reveal" data-provider="other">
+          <div class="model-item reveal" data-provider="other" style="display:none">
             <div class="model-info">
               <div class="model-icon mistral">M</div>
               <div>
                 <div class="model-desc-row">
                   <h4>Mistral Large 2</h4>
-                  <span class="status-badge coming-soon">接入中</span>
+                  <span class="status-badge coming-soon" data-zh="接入中" data-en="Coming Soon">接入中</span>
                 </div>
-                <div class="model-desc">欧洲最强模型，多语言能力强，适合多语种业务场景</div>
+                <div class="model-desc" data-zh="欧洲最强模型，多语言能力强，适合多语种业务场景" data-en="Europe's strongest model, powerful multilingual capabilities, ideal for multilingual business scenarios">欧洲最强模型，多语言能力强，适合多语种业务场景</div>
                 <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-                  <span class="scenario-tag">多语言</span>
-                  <span class="scenario-tag">翻译</span>
-                  <span class="scenario-tag">企业应用</span>
+                  <span class="scenario-tag" data-zh="多语言" data-en="Multilingual">多语言</span>
+                  <span class="scenario-tag" data-zh="翻译" data-en="Translation">翻译</span>
+                  <span class="scenario-tag" data-zh="企业应用" data-en="Enterprise Apps">企业应用</span>
                 </div>
               </div>
             </div>
-            <div class="coming-overlay"><span>接入中</span></div>
+            <div class="coming-overlay"><span data-zh="接入中" data-en="Coming Soon">接入中</span></div>
           </div>
         </div>
 
 
         <div class="models-summary reveal">
-          <p>除以上模型外，我们还支持以下厂商：</p>
+          <p data-zh="除以上模型外，我们还支持以下厂商：" data-en="Beyond these, we also support:">除以上模型外，我们还支持以下厂商：</p>
           <div class="providers">
             <span class="prov"><span class="prov-dot" style="background:#6366f1"></span>Midjourney</span>
             <span class="prov"><span class="prov-dot" style="background:#22d3ee"></span>Cohere</span>
@@ -1433,9 +1657,9 @@
     <section class="section" id="pricing">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-eyebrow">计费原则</span>
-          <h2>没有套路，只有真诚</h2>
-          <p>用多少充多少，余额永久有效，告别额度恐慌</p>
+          <span class="section-eyebrow" data-zh="计费原则" data-en="Pricing">计费原则</span>
+          <h2 data-zh="没有套路，只有真诚" data-en="No Surprises, Just Honesty">没有套路，只有真诚</h2>
+          <p data-zh="用多少充多少，余额永久有效，告别额度恐慌" data-en="Pay as you go, balance never expires, no quota anxiety">用多少充多少，余额永久有效，告别额度恐慌</p>
         </div>
 
         <!-- 拒绝什么 -->
@@ -1444,29 +1668,29 @@
             <div class="nope-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
             </div>
-            <h3>不订阅</h3>
-            <p>没有月费/年费，不用了就停，没有自动扣费</p>
+            <h3 data-zh="不订阅" data-en="No Subscriptions">不订阅</h3>
+            <p data-zh="没有月费/年费，不用了就停，没有自动扣费" data-en="No monthly/annual fees, stop anytime, no auto-charge">没有月费/年费，不用了就停，没有自动扣费</p>
           </div>
           <div class="card nope-card reveal reveal-delay-1">
             <div class="nope-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
             </div>
-            <h3>不套餐</h3>
-            <p>没有固定档位，充值金额完全自由</p>
+            <h3 data-zh="不套餐" data-en="No Bundles">不套餐</h3>
+            <p data-zh="没有固定档位，充值金额完全自由" data-en="No fixed tiers, top up any amount freely">没有固定档位，充值金额完全自由</p>
           </div>
           <div class="card nope-card reveal reveal-delay-2">
             <div class="nope-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
             </div>
-            <h3>不分级</h3>
-            <p>没有会员等级，所有用户同等待遇</p>
+            <h3 data-zh="不分级" data-en="No Tiers">不分级</h3>
+            <p data-zh="没有会员等级，所有用户同等待遇" data-en="No membership levels, equal treatment for all">没有会员等级，所有用户同等待遇</p>
           </div>
           <div class="card nope-card reveal reveal-delay-3">
             <div class="nope-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
             </div>
-            <h3>无隐藏收费</h3>
-            <p>明码标价，无隐藏加价，无最低消费门槛</p>
+            <h3 data-zh="无隐藏收费" data-en="No Hidden Fees">无隐藏收费</h3>
+            <p data-zh="明码标价，无隐藏加价，无最低消费门槛" data-en="Transparent pricing, no hidden markups, no minimum spend">明码标价，无隐藏加价，无最低消费门槛</p>
           </div>
         </div>
 
@@ -1478,8 +1702,8 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
               </div>
               <div>
-                <h4>按量付费</h4>
-                <p>随充随用，用多少充多少，余额永久有效</p>
+                <h4 data-zh="按量付费" data-en="Pay-as-you-go">按量付费</h4>
+                <p data-zh="随充随用，用多少充多少，余额永久有效" data-en="Top up anytime, pay only for what you use, balance never expires">随充随用，用多少充多少，余额永久有效</p>
               </div>
             </div>
             <div class="promise-item">
@@ -1487,8 +1711,8 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
               </div>
               <div>
-                <h4>价格最低</h4>
-                <p>全网最低价，不做任何隐藏加价</p>
+                <h4 data-zh="价格最低" data-en="Lowest Price">价格最低</h4>
+                <p data-zh="全网最低价，不做任何隐藏加价" data-en="Lowest prices online, no hidden markups">全网最低价，不做任何隐藏加价</p>
               </div>
             </div>
             <div class="promise-item">
@@ -1496,8 +1720,8 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
               </div>
               <div>
-                <h4>服务最稳</h4>
-                <p>全官方转发，99.9% 可用性保障</p>
+                <h4 data-zh="服务最稳" data-en="Most Reliable">服务最稳</h4>
+                <p data-zh="全官方转发，99.9% 可用性保障" data-en="Full official forwarding, 99.9% uptime guarantee">全官方转发，99.9% 可用性保障</p>
               </div>
             </div>
             <div class="promise-item">
@@ -1505,10 +1729,24 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
               </div>
               <div>
-                <h4>满血模型</h4>
-                <p>全部官转，拒绝掺假、缩水、替换</p>
+                <h4 data-zh="满血模型" data-en="Full-Power Models">满血模型</h4>
+                <p data-zh="全部官转，拒绝掺假、缩水、替换" data-en="All official, no downgrades or substitutions">全部官转，拒绝掺假、缩水、替换</p>
               </div>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW USER PROMO -->
+    <section class="promo-section">
+      <div class="container">
+        <div class="promo-banner reveal">
+          <div class="promo-icon">🎉</div>
+          <div class="promo-content">
+            <span class="promo-tag" data-zh="限时活动" data-en="Limited Offer">限时活动</span>
+            <h3 data-zh="新用户 <span class=&quot;price-highlight&quot;>￥1</span> 购 $20 额度" data-en="New User <span class=&quot;price-highlight&quot;>$1</span> for $20 Credits">新用户 <span class="price-highlight">￥1</span> 购 $20 额度</h3>
+            <p data-zh="一个月有效期，活动截至本月底。有需要的按需购买，超低价体验所有模型！" data-en="Valid for one month, ends at month end. Buy as needed — experience all models at ultra-low price!">一个月有效期，活动截至本月底。有需要的按需购买，超低价体验所有模型！</p>
           </div>
         </div>
       </div>
@@ -1519,32 +1757,32 @@
       <div class="section">
         <div class="container">
           <div class="section-header reveal">
-            <span class="section-eyebrow">邀请奖励</span>
-            <h2>邀请好友，永久免费用</h2>
-            <p>我们只有一个活动：邀请 = 550 万额度</p>
+            <span class="section-eyebrow" data-zh="邀请奖励" data-en="Referral Rewards">邀请奖励</span>
+            <h2 data-zh="邀请好友，永久免费用" data-en="Invite Friends, Use Free Forever">邀请好友，永久免费用</h2>
+            <p data-zh="邀请送 500 万额度活动持续进行中" data-en="5M tokens referral reward continues">邀请送 500 万额度活动持续进行中</p>
           </div>
 
           <!-- Big reward card -->
           <div class="reward-showcase reveal">
             <div class="reward-split">
               <div class="reward-side">
-                <div class="reward-label">邀请人</div>
+                <div class="reward-label" data-zh="邀请人" data-en="You">邀请人</div>
                 <div class="reward-amount">5,000,000</div>
-                <div class="reward-unit">tokens 额度</div>
+                <div class="reward-unit" data-zh="tokens 额度" data-en="tokens">tokens 额度</div>
               </div>
               <div class="reward-divider">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
                 <span class="reward-connector">+</span>
               </div>
               <div class="reward-side">
-                <div class="reward-label">新用户</div>
+                <div class="reward-label" data-zh="新用户" data-en="Friend">新用户</div>
                 <div class="reward-amount">500,000</div>
-                <div class="reward-unit">tokens 额度</div>
+                <div class="reward-unit" data-zh="tokens 额度" data-en="tokens">tokens 额度</div>
               </div>
             </div>
             <div class="reward-note">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
-              双方同时到账，邀请数量无上限 · 多邀多得，永久有效
+              <span data-zh="双方同时到账，邀请数量无上限 · 多邀多得，永久有效" data-en="Both receive instantly, unlimited invites, permanent validity">双方同时到账，邀请数量无上限 · 多邀多得，永久有效</span>
             </div>
           </div>
 
@@ -1554,8 +1792,8 @@
               <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
             </div>
             <div class="free-forever-text">
-              <h3>邀请制 = 永久免费</h3>
-              <p>持续邀请好友获取额度，你就可以<span style="color:var(--accent);font-weight:700">永久免费</span>使用所有满血模型。不需要充值一分钱，告别额度恐慌。</p>
+              <h3 data-zh="邀请制 = 永久免费" data-en="Invites = Free Forever">邀请制 = 永久免费</h3>
+              <p data-zh="持续邀请好友获取额度，你就可以<span style=&quot;color:var(--accent);font-weight:700&quot;>永久免费</span>使用所有满血模型。不需要充值一分钱，告别额度恐慌。" data-en="Keep inviting friends to earn credits and use all full-power models <span style=&quot;color:var(--accent);font-weight:700&quot;>free forever</span>. No top-up needed, no quota anxiety.">持续邀请好友获取额度，你就可以<span style="color:var(--accent);font-weight:700">永久免费</span>使用所有满血模型。不需要充值一分钱，告别额度恐慌。</p>
             </div>
           </div>
 
@@ -1563,33 +1801,55 @@
           <div class="steps-grid" style="margin-top: 40px;">
             <div class="card step-card reveal">
               <div class="step-num">1</div>
-              <h3>注册获取邀请码</h3>
-              <p>登录后在个人中心生成你的专属邀请码</p>
+              <h3 data-zh="注册获取邀请码" data-en="Register & Get Invite Code">注册获取邀请码</h3>
+              <p data-zh="登录后在个人中心生成你的专属邀请码" data-en="Generate your unique invite code in your dashboard after login">登录后在个人中心生成你的专属邀请码</p>
             </div>
             <div class="card step-card reveal reveal-delay-1">
               <div class="step-num">2</div>
-              <h3>分享给朋友</h3>
-              <p>通过微信群、朋友圈、社交媒体分享</p>
+              <h3 data-zh="分享给朋友" data-en="Share with Friends">分享给朋友</h3>
+              <p data-zh="通过微信群、朋友圈、社交媒体分享" data-en="Share via WeChat, social media, or anywhere">通过微信群、朋友圈、社交媒体分享</p>
             </div>
             <div class="card step-card reveal reveal-delay-2">
               <div class="step-num">3</div>
-              <h3>双方瓜分 550 万</h3>
-              <p>好友用你的邀请码注册，额度自动到账</p>
+              <h3 data-zh="双方各得奖励" data-en="Both Get Rewarded">双方各得奖励</h3>
+              <p data-zh="好友用你的邀请码注册，额度自动到账。如未到账请添加 ccvibe2026 解决" data-en="Friend registers with your code, credits arrive instantly. If not, add ccvibe2026 for help">好友用你的邀请码注册，额度自动到账。如未到账请添加 ccvibe2026 解决</p>
+            </div>
+          </div>
+
+          <!-- Help notice: reward not arrived -->
+          <div class="redeem-box reveal" style="margin-top:32px;">
+            <div class="redeem-icon" style="background:rgba(196,117,90,0.08);">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            </div>
+            <div class="redeem-content">
+              <h3 data-zh="邀请额度未到账？" data-en="Reward Not Received?">邀请额度未到账？</h3>
+              <p data-zh="如邀请后额度没有自动到账，请添加 <strong style=&quot;color:var(--accent);&quot;>ccvibe2026</strong>（备注 modelSet）联系我们，我们将立即为你处理。" data-en="If credits didn't arrive automatically, add WeChat <strong style=&quot;color:var(--accent);&quot;>ccvibe2026</strong> (note: modelSet) and we'll resolve it.">如邀请后额度没有自动到账，请添加 <strong style="color:var(--accent);">ccvibe2026</strong>（备注 modelSet）联系我们，我们将立即为你处理。</p>
             </div>
           </div>
 
           <!-- Redemption code section -->
-          <div class="redeem-box reveal">
+          <div class="redeem-box reveal" style="margin-top:16px;">
             <div class="redeem-icon">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
             </div>
             <div class="redeem-content">
-              <h3>官方群兑换码</h3>
-              <p>加入 ModelSet 官方服务群，我们会不定时发放兑换码，可直接兑换额度使用。关注群消息，不错过每一次福利。</p>
-              <a href="https://ai.modelset.top/about" class="btn btn-primary" style="margin-top:12px;">
+              <h3 data-zh="微信社群 · 兑换码福利" data-en="WeChat Community · Redemption Codes">微信社群 · 兑换码福利</h3>
+              <p data-zh="添加 <strong style=&quot;color:var(--accent);&quot;>ccvibe2026</strong> 并备注 <strong>modelSet</strong> 即可加入微信社群。每新加入 <strong>10 名会员</strong>，群内将发放兑换码，<strong>手慢无</strong>！兑换码可用于本平台所有模型。" data-en="Add WeChat <strong style=&quot;color:var(--accent);&quot;>ccvibe2026</strong> with note <strong>modelSet</strong> to join. Every <strong>10 new members</strong> → redemption codes distributed, <strong>first come, first served</strong>! Valid for all models.">添加 <strong style="color:var(--accent);">ccvibe2026</strong> 并备注 <strong>modelSet</strong> 即可加入微信社群。每新加入 <strong>10 名会员</strong>，群内将发放兑换码，<strong>手慢无</strong>！兑换码可用于本平台所有模型。</p>
+              <button type="button" class="btn btn-primary" style="margin-top:12px;" id="joinGroupBtn">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
-                加入官方群
-              </a>
+                <span data-zh="加入社群" data-en="Join Group">加入社群</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Daily check-in -->
+          <div class="checkin-box reveal">
+            <div class="checkin-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M8 14l2 2 4-4"/></svg>
+            </div>
+            <div class="checkin-content">
+              <h3 data-zh="每日签到送额度" data-en="Daily Check-in Rewards">每日签到送额度</h3>
+              <p data-zh="每日签到可获得随机额度，上线即可领取，可用于平台所有模型。坚持签到，积少成多！" data-en="Sign in daily for random credits, claim anytime, valid for all models. Keep checking in, credits add up!">每日签到可获得随机额度，上线即可领取，可用于平台所有模型。坚持签到，积少成多！</p>
             </div>
           </div>
         </div>
@@ -1600,43 +1860,64 @@
     <section class="section" id="faq">
       <div class="container" style="max-width: 720px;">
         <div class="section-header reveal">
-          <span class="section-eyebrow">FAQ</span>
-          <h2>常见问题</h2>
+          <span class="section-eyebrow" data-zh="FAQ" data-en="FAQ">FAQ</span>
+          <h2 data-zh="常见问题" data-en="FAQ">常见问题</h2>
         </div>
         <div class="faq-item reveal">
           <button class="faq-toggle">
-            ModelSet 是什么？
+            <span class="faq-q" data-zh="ModelSet 是什么？" data-en="What is ModelSet?">ModelSet 是什么？</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
           </button>
-          <div class="faq-answer"><div class="faq-answer-inner">ModelSet 是一个 AI 模型中转服务平台，聚合了全球顶尖 AI 模型（包括 Anthropic、OpenAI、Google 等），通过统一的 API 接口为开发者提供稳定、高速、低成本的 AI 服务。</div></div>
+          <div class="faq-answer"><div class="faq-answer-inner" data-zh="ModelSet 是一个 AI 模型中转服务平台，聚合了全球顶尖 AI 模型（包括 Anthropic、OpenAI、Google 等），通过统一的 API 接口为开发者提供稳定、高速、低成本的 AI 服务。" data-en="ModelSet is an AI model gateway service aggregating the world's top AI models (including Anthropic, OpenAI, Google and more), providing developers with stable, fast and cost-effective AI services through a unified API.">ModelSet 是一个 AI 模型中转服务平台，聚合了全球顶尖 AI 模型（包括 Anthropic、OpenAI、Google 等），通过统一的 API 接口为开发者提供稳定、高速、低成本的 AI 服务。</div></div>
         </div>
         <div class="faq-item reveal reveal-delay-1">
           <button class="faq-toggle">
-            如何开始使用？
+            <span class="faq-q" data-zh="如何开始使用？" data-en="How do I get started?">如何开始使用？</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
           </button>
-          <div class="faq-answer"><div class="faq-answer-inner">1. 访问 modelset.top 注册<br>2. 获取 API Key<br>3. 配置 base_url 为 https://ai.modelset.top<br>4. 随充随用，用多少充多少，余额永久有效！</div></div>
+          <div class="faq-answer"><div class="faq-answer-inner" data-zh="1. 访问 modelset.top 注册<br>2. 获取 API Key<br>3. 配置 base_url 为 https://ai.modelset.top<br>4. 随充随用，用多少充多少，余额永久有效！" data-en="1. Visit modelset.top to register<br>2. Get your API Key<br>3. Set base_url to https://ai.modelset.top<br>4. Top up anytime, pay as you go, balance never expires!">1. 访问 modelset.top 注册<br>2. 获取 API Key<br>3. 配置 base_url 为 https://ai.modelset.top<br>4. 随充随用，用多少充多少，余额永久有效！</div></div>
         </div>
         <div class="faq-item reveal reveal-delay-2">
           <button class="faq-toggle">
-            支持哪些 AI 模型？
+            <span class="faq-q" data-zh="支持哪些 AI 模型？" data-en="Which AI models are supported?">支持哪些 AI 模型？</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
           </button>
-          <div class="faq-answer"><div class="faq-answer-inner">50+ 主流 AI 模型：Claude Fable 5/Sonnet 5/Sonnet 4.6/Sonnet 4.5、Claude Opus 4.8/4.7/4.6/4.5、Claude Haiku 4.5、GPT-4.1/GPT-4.1 Mini/o3、Gemini 2.5 Pro/Flash、DeepSeek V3、Qwen 2.5 Max、Mistral Large 2 等。</div></div>
+          <div class="faq-answer"><div class="faq-answer-inner" data-zh="50+ 主流 AI 模型：Claude Fable 5/Sonnet 5/Sonnet 4.6/Sonnet 4.5、Claude Opus 5/4.8/4.7/4.6/4.5、Claude Haiku 4.5、GPT-4.1/GPT-4.1 Mini/o3、Gemini 2.5 Pro/Flash、DeepSeek V3、Qwen 2.5 Max、Mistral Large 2 等。" data-en="50+ top AI models: Claude Fable 5/Sonnet 5/Sonnet 4.6/Sonnet 4.5, Claude Opus 5/4.8/4.7/4.6/4.5, Claude Haiku 4.5, GPT-4.1/GPT-4.1 Mini/o3, Gemini 2.5 Pro/Flash, DeepSeek V3, Qwen 2.5 Max, Mistral Large 2 and more.">50+ 主流 AI 模型：Claude Fable 5/Sonnet 5/Sonnet 4.6/Sonnet 4.5、Claude Opus 5/4.8/4.7/4.6/4.5、Claude Haiku 4.5、GPT-4.1/GPT-4.1 Mini/o3、Gemini 2.5 Pro/Flash、DeepSeek V3、Qwen 2.5 Max、Mistral Large 2 等。</div></div>
         </div>
         <div class="faq-item reveal reveal-delay-3">
           <button class="faq-toggle">
-            邀请奖励是什么？
+            <span class="faq-q" data-zh="邀请奖励是什么？额度没到账怎么办？" data-en="What are the referral rewards? What if credits don't arrive?">邀请奖励是什么？额度没到账怎么办？</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
           </button>
-          <div class="faq-answer"><div class="faq-answer-inner">每邀请一位新用户注册，你将获得500万额度，新用户将获得50万额度。邀请数量无上限，持续邀请即可永久免费使用所有模型。额度实时到账，无需任何操作。</div></div>
+          <div class="faq-answer"><div class="faq-answer-inner" data-zh="每邀请一位新用户注册，你将获得500万额度，新用户将获得50万额度。邀请数量无上限，持续邀请即可永久免费使用所有模型。额度实时到账，无需任何操作。<br><strong>如额度未自动到账，请添加微信 ccvibe2026（备注 modelSet）联系我们处理。</strong>" data-en="Each new user you invite earns you 5M credits, and they get 500K. Unlimited invites, keep inviting to use all models free forever. Credits arrive in real-time, no action needed.<br><strong>If credits don't arrive automatically, add WeChat ccvibe2026 (note: modelSet) and we'll resolve it.</strong>">每邀请一位新用户注册，你将获得500万额度，新用户将获得50万额度。邀请数量无上限，持续邀请即可永久免费使用所有模型。额度实时到账，无需任何操作。<br><strong>如额度未自动到账，请添加微信 ccvibe2026（备注 modelSet）联系我们处理。</strong></div></div>
         </div>
         <div class="faq-item reveal reveal-delay-4">
           <button class="faq-toggle">
-            支持哪些客户端？
+            <span class="faq-q" data-zh="支持哪些客户端？" data-en="Which clients are supported?">支持哪些客户端？</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
           </button>
-          <div class="faq-answer"><div class="faq-answer-inner">兼容所有支持 OpenAI / Anthropic API 格式的客户端：Claude Code、Cursor、Codex、OpenClaw、Continue、LobeChat、NextChat 等。只需修改 base_url 和 API Key 即可无缝切换。</div></div>
+          <div class="faq-answer"><div class="faq-answer-inner" data-zh="兼容所有支持 OpenAI / Anthropic API 格式的客户端：Claude Code、Cursor、Codex、OpenClaw、Continue、LobeChat、NextChat 等。只需修改 base_url 和 API Key 即可无缝切换。" data-en="Compatible with all clients supporting OpenAI / Anthropic API formats: Claude Code, Cursor, Codex, OpenClaw, Continue, LobeChat, NextChat and more. Just change base_url and API Key to switch seamlessly.">兼容所有支持 OpenAI / Anthropic API 格式的客户端：Claude Code、Cursor、Codex、OpenClaw、Continue、LobeChat、NextChat 等。只需修改 base_url 和 API Key 即可无缝切换。</div></div>
+        </div>
+        <div class="faq-item reveal reveal-delay-4">
+          <button class="faq-toggle">
+            <span class="faq-q" data-zh="如何加入微信社群？兑换码怎么用？" data-en="How to join WeChat group? How to use redemption codes?">如何加入微信社群？兑换码怎么用？</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner" data-zh="添加微信 <strong>ccvibe2026</strong>（备注 modelSet）即可加入社群。每新加入 <strong>10 名会员</strong>，群内将发放兑换码，手慢无！兑换码可用于本平台所有模型。" data-en="Add WeChat <strong>ccvibe2026</strong> (note: modelSet) to join the community. Every <strong>10 new members</strong> → redemption codes distributed, first come first served! Codes valid for all models on our platform.">添加微信 <strong>ccvibe2026</strong>（备注 modelSet）即可加入社群。每新加入 <strong>10 名会员</strong>，群内将发放兑换码，手慢无！兑换码可用于本平台所有模型。</div></div>
+        </div>
+        <div class="faq-item reveal reveal-delay-4">
+          <button class="faq-toggle">
+            <span class="faq-q" data-zh="每日签到有什么用？" data-en="What's the daily check-in for?">每日签到有什么用？</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner" data-zh="每日签到可获得<strong>随机额度</strong>奖励，可用于平台所有模型。坚持签到，积少成多！" data-en="Daily check-in earns <strong>random credits</strong> rewards, valid for all models on the platform. Keep checking in, credits add up!">每日签到可获得<strong>随机额度</strong>奖励，可用于平台所有模型。坚持签到，积少成多！</div></div>
+        </div>
+        <div class="faq-item reveal reveal-delay-4">
+          <button class="faq-toggle">
+            <span class="faq-q" data-zh="新用户 ￥1 购 $20 额度怎么参与？" data-en="How to get the ￥1 for $20 new user offer?">新用户 ￥1 购 $20 额度怎么参与？</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner" data-zh="新用户登录后即可参与，￥1 可购买 $20 额度，有效期一个月，活动截至本月底。有需要的按需购买，超低价体验所有模型！" data-en="Available after new user registration, ￥1 buys $20 credits, valid for one month, offer ends at month end. Buy as needed — experience all models at ultra-low price!">新用户登录后即可参与，￥1 可购买 $20 额度，有效期一个月，活动截至本月底。有需要的按需购买，超低价体验所有模型！</div></div>
         </div>
       </div>
     </section>
@@ -1645,11 +1926,11 @@
     <section class="cta-section">
       <div class="container">
         <div class="cta-box reveal">
-          <h3>立即开始使用 ModelSet</h3>
-          <p>加入全球 100,000+ 开发者，以最低价格使用最顶尖的 AI 模型</p>
-          <a href="https://ai.modelset.top/login" class="btn-white">
+          <h3 data-zh="立即开始使用 ModelSet" data-en="Start Using ModelSet Now">立即开始使用 ModelSet</h3>
+          <p data-zh="加入全球 100,000+ 开发者，以最低价格使用最顶尖的 AI 模型" data-en="Join 100,000+ developers worldwide, use top AI models at the lowest price">加入全球 100,000+ 开发者，以最低价格使用最顶尖的 AI 模型</p>
+          <a href="https://modelset.top/login" class="btn-white">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-            免费获取 API Key
+            <span data-zh="免费获取 API Key" data-en="Get Free API Key">免费获取 API Key</span>
           </a>
         </div>
       </div>
@@ -1662,18 +1943,31 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <span class="footer-logo">ModelSet</span>
-          <p>全球顶尖 AI 模型中转站<br>一个 Key，畅享所有大模型</p>
+          <p data-zh="全球顶尖 AI 模型中转站<br>一个 Key，畅享所有大模型" data-en="Global AI Model Gateway<br>One Key, all top models">全球顶尖 AI 模型中转站<br>一个 Key，畅享所有大模型</p>
         </div>
         <div class="footer-links">
-          <a href="https://ai.modelset.top/login" class="footer-link">免费获取 API Key</a>
-          <a href="#features" class="footer-link">核心优势</a>
-          <a href="#models" class="footer-link">模型矩阵</a>
-          <a href="#referral" class="footer-link">邀请奖励</a>
+          <a href="https://modelset.top/login" class="footer-link" data-zh="免费获取 API Key" data-en="Get Free API Key">免费获取 API Key</a>
+          <a href="#features" class="footer-link" data-zh="核心优势" data-en="Features">核心优势</a>
+          <a href="#models" class="footer-link" data-zh="模型矩阵" data-en="Models">模型矩阵</a>
+          <a href="#referral" class="footer-link" data-zh="邀请奖励" data-en="Referral">邀请奖励</a>
         </div>
         <div class="footer-contact">
-          <span class="footer-contact-label">联系我们</span>
-          <a href="https://ai.modelset.top/about" class="footer-link">官方服务群</a>
-          <a href="https://ai.modelset.top/about" class="footer-link">帮助中心</a>
+          <span class="footer-contact-label" data-zh="联系我们" data-en="Contact Us">联系我们</span>
+          <a href="https://modelset.top/about" class="footer-link" data-zh="官方服务群" data-en="Official Group">官方服务群</a>
+          <a href="https://modelset.top/about" class="footer-link" data-zh="帮助中心" data-en="Help Center">帮助中心</a>
+        </div>
+        <div class="footer-qr">
+          <span class="footer-contact-label" data-zh="微信联系" data-en="WeChat">微信联系</span>
+          <div class="footer-qr-grid">
+            <div class="footer-qr-item" id="qrSupport">
+              <img src="技术支持-wechat.jpg" alt="技术支持微信二维码" loading="lazy" width="120" height="120">
+              <span class="footer-qr-label" data-zh="技术支持" data-en="Tech Support">技术支持</span>
+            </div>
+            <div class="footer-qr-item">
+              <img src="企业微信客服.jpg" alt="企业微信客服二维码" loading="lazy" width="120" height="120">
+              <span class="footer-qr-label" data-zh="客服" data-en="Customer Service">客服</span>
+            </div>
+          </div>
         </div>
       </div>
       <div class="footer-bottom">
@@ -1682,7 +1976,21 @@
     </div>
   </footer>
 
-  <div class="toast" id="toast" role="status" aria-live="polite">已复制到剪贴板</div>
+  <div class="toast" id="toast" role="status" aria-live="polite" data-zh="已复制到剪贴板" data-en="Copied to clipboard">已复制到剪贴板</div>
+
+  <!-- QR Modal (加入社群) -->
+  <div class="qr-modal" id="qrModal" aria-hidden="true">
+    <div class="qr-modal-overlay" id="qrModalOverlay"></div>
+    <div class="qr-modal-content" role="dialog" aria-modal="true" aria-label="扫码加入社群">
+      <button class="qr-modal-close" id="qrModalClose" aria-label="关闭">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <h3 class="qr-modal-title" data-zh="扫码加入社群" data-en="Scan to Join Group">扫码加入社群</h3>
+      <p class="qr-modal-sub" data-zh="添加微信，备注 modelSet" data-en="Add WeChat, note: modelSet">添加微信，备注 modelSet</p>
+      <img src="技术支持-wechat.jpg" alt="技术支持微信二维码 - 扫码加入社群" class="qr-modal-img" width="280" height="280">
+      <p class="qr-modal-tip" data-zh="每新加入 10 名会员，群内发放兑换码，手慢无！" data-en="Every 10 new members → redemption codes, first come first served!">每新加入 10 名会员，群内发放兑换码，手慢无！</p>
+    </div>
+  </div>
 
   <script>
     // Nav: hide on scroll down, show on scroll up
@@ -1711,7 +2019,7 @@
     }));
 
     // Terminal copy + toast
-    const TERMINAL_CMDS = 'export ANTHROPIC_BASE_URL="https://modelset.top"\nexport ANTHROPIC_AUTH_TOKEN="sk-xxxx"\nclaude';
+    const TERMINAL_CMDS = 'export ANTHROPIC_BASE_URL="https://ai.modelset.top"\nexport ANTHROPIC_AUTH_TOKEN="sk-xxxx"\nclaude';
     const toast = document.getElementById('toast');
     let toastTimer;
     function showToast() {
@@ -1747,7 +2055,7 @@
     }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-    // Model tabs
+    // Model tabs (default: Anthropic active, others hidden)
     document.querySelectorAll('.model-tab').forEach(tab => {
       tab.addEventListener('click', function() {
         document.querySelectorAll('.model-tab').forEach(t => {
@@ -1758,7 +2066,7 @@
         this.setAttribute('aria-pressed', 'true');
         const provider = this.dataset.provider;
         document.querySelectorAll('.model-item').forEach(item => {
-          item.style.display = (provider === 'all' || item.dataset.provider === provider) ? 'flex' : 'none';
+          item.style.display = item.dataset.provider === provider ? 'flex' : 'none';
         });
       });
     });
@@ -1783,6 +2091,32 @@
       });
     });
 
+    // QR Modal (加入社群)
+    const qrModal = document.getElementById('qrModal');
+    const qrModalOverlay = document.getElementById('qrModalOverlay');
+    const qrModalClose = document.getElementById('qrModalClose');
+    const joinGroupBtn = document.getElementById('joinGroupBtn');
+    const qrSupport = document.getElementById('qrSupport');
+
+    function openQrModal() {
+      qrModal.classList.add('open');
+      qrModal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeQrModal() {
+      qrModal.classList.remove('open');
+      qrModal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+    joinGroupBtn.addEventListener('click', openQrModal);
+    qrModalOverlay.addEventListener('click', closeQrModal);
+    qrModalClose.addEventListener('click', closeQrModal);
+    // Click footer QR image to enlarge
+    qrSupport.querySelector('img').addEventListener('click', openQrModal);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && qrModal.classList.contains('open')) closeQrModal();
+    });
+
     // Smooth scroll (预留固定导航栏高度)
     document.querySelectorAll('a[href^="#"]').forEach(a => {
       a.addEventListener('click', function(e) {
@@ -1792,6 +2126,78 @@
         window.scrollTo({ top: t.getBoundingClientRect().top + pageYOffset - 72, behavior: 'smooth' });
       });
     });
+
+    // ====== LANGUAGE SWITCHER ======
+    const langDropdown = document.getElementById('langDropdown');
+    const langBtn = document.getElementById('langBtn');
+    const langMenu = document.getElementById('langMenu');
+    const langLabel = document.getElementById('langLabel');
+    const langOptions = langMenu.querySelectorAll('.lang-option');
+    let currentLang = 'zh';
+
+    // Toggle dropdown
+    langBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = langDropdown.classList.toggle('open');
+      langBtn.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Close on click outside
+    document.addEventListener('click', (e) => {
+      if (!langDropdown.contains(e.target)) {
+        langDropdown.classList.remove('open');
+        langBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Close on Escape
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        langDropdown.classList.remove('open');
+        langBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Switch language
+    function switchLang(lang) {
+      currentLang = lang;
+      langLabel.textContent = lang === 'zh' ? '中文' : 'EN';
+
+      // Update active option
+      langOptions.forEach(opt => {
+        opt.classList.toggle('active', opt.dataset.lang === lang);
+      });
+
+      // Update all elements with data-zh / data-en
+      document.querySelectorAll('[data-zh][data-en]').forEach(el => {
+        const text = el.getAttribute('data-' + lang);
+        if (text !== null) {
+          // Use innerHTML to support <br>, <strong>, <span> etc.
+          el.innerHTML = text;
+        }
+      });
+
+      // Update toast text
+      const toastEl = document.getElementById('toast');
+      if (toastEl) {
+        toastEl.textContent = lang === 'zh' ? '已复制到剪贴板' : 'Copied to clipboard';
+      }
+
+      // Update html lang attribute
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+
+      // Close dropdown
+      langDropdown.classList.remove('open');
+      langBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    // Bind option clicks
+    langOptions.forEach(opt => {
+      opt.addEventListener('click', () => switchLang(opt.dataset.lang));
+    });
+
+    // Initialize default language
+    switchLang('zh');
   </script>
 </body>
 </html>
