@@ -10,7 +10,7 @@
 
 <div align="center">
 
-<img src="assets/logo.jpg" alt="ModelSet Logo" width="120" />
+<img src="assets/logo-prod.svg" alt="ModelSet Logo" width="200" />
 
 **One API Key. All Models. Lowest Price.**
 
@@ -18,7 +18,7 @@
 [![50+ Models](https://img.shields.io/badge/models-50%2B-c4755a?style=for-the-badge)](https://modelset.top)
 [![100K+ Developers](https://img.shields.io/badge/developers-100K%2B-2a2a2a?style=for-the-badge)](https://modelset.top)
 
-[🚀 Get Started](https://modelset.top/login) · [🎁 ￥1 购 $20](#-new-user-special-1-for-20-credits) · [📖 Documentation](docs/quick-start.md) · [💬 Community](https://modelset.top/about) · [📄 FAQ](docs/faq.md)
+[🚀 Get Started](https://modelset.top/) · [🎁 ￥1 购 $20](#-new-user-special-1-for-20-credits) · [📖 Documentation](docs/quick-start.md) · [💬 Community](https://modelset.top/about.html) · [📄 FAQ](docs/faq.md)
 
 </div>
 
@@ -32,7 +32,7 @@
 
 </div>
 
-ModelSet exists to break down the barriers — price, complexity, and access — so every developer, student, and creator around the world can harness the power of the world's best AI models.
+ModelSet focuses on **AI programming and intelligent software engineering**, addressing the pain points of high model deployment costs, high barriers to AI-powered development, and low coding efficiency. We enable developers worldwide to use cutting-edge AI models and development technologies at **low cost and low barriers**, empowering engineering automation and efficient code iteration to maximize R&D productivity.
 
 ## What is ModelSet?
 
@@ -69,7 +69,7 @@ Instead of managing separate accounts, billing, and integrations across multiple
 
 ### Step 1: Get your API Key
 
-Visit [modelset.top/login](https://modelset.top/login) to register and get your API Key. Free to register, no credit card required.
+Visit [modelset.top](https://modelset.top/) to register and get your API Key. Free to register, no credit card required.
 
 ### Step 2: Configure environment variables
 
@@ -144,7 +144,7 @@ Add WeChat **ccvibe2026** with note **modelSet** to join our WeChat community gr
 - Every **10 new members** → redemption codes are distributed in the group — **first come, first served!**
 - Redemption codes can be used for **all models** on the platform
 
-👉 [Join Official Group →](https://modelset.top/about)
+👉 [Join Official Group →](https://modelset.top/about.html)
 
 ### ✅ Daily Check-in = Free Credits
 
@@ -188,14 +188,24 @@ Sign in daily to receive **random credit rewards** — applicable to **all model
 | Claude Opus 4.5 | `claude-opus-4.5` | Classic Opus, deep analysis & research |
 | Claude Haiku 4.5 | `claude-haiku-4.5` | Lightweight & fast, real-time responses |
 
-### OpenAI GPT 🔄 (Coming Soon)
+### OpenAI GPT ✅ (Available Now)
 
 | Model | Model ID | Description |
 |-------|----------|-------------|
-| GPT-4.1 | `gpt-4.1` | Flagship multimodal, instruction following |
-| o3 | `o3` | Deep reasoning, math & logic |
-| GPT-4.1 Mini | `gpt-4.1-mini` | Lightweight & efficient, high throughput |
-| DALL·E 3 | `dall-e-3` | Text-to-image generation |
+| gpt-5.6-terra | `gpt-5.6-terra` | Next-gen general flagship, reasoning + coding + agent |
+| gpt-5.6-sol | `gpt-5.6-sol` | High-perf software engineering & complex reasoning |
+| gpt-5.6-luna | `gpt-5.6-luna` | Low latency, real-time interaction & lightweight agents |
+| gpt-5.5-openai-compact | `gpt-5.5-openai-compact` | Compact GPT-5.5, balanced speed & cost |
+| gpt-5.5 | `gpt-5.5` | Stable general flagship |
+| gpt-5.4-openai-compact | `gpt-5.4-openai-compact` | Compact GPT-5.4, high-throughput production |
+| gpt-5.4-mini | `gpt-5.4-mini` | Lightweight & fast, daily chat & summarization |
+| gpt-5.4 | `gpt-5.4` | Mature general model, reasoning & coding |
+| gpt-5.3-codex-spark | `gpt-5.3-codex-spark` | Fast coding loops, generation & repo tasks |
+| codex-auto-review | `codex-auto-review` | Automated code review, defects & test gaps |
+| GPT-4.1 | `gpt-4.1` | Flagship multimodal, instruction following (Coming Soon) |
+| o3 | `o3` | Deep reasoning, math & logic (Coming Soon) |
+| GPT-4.1 Mini | `gpt-4.1-mini` | Lightweight & efficient (Coming Soon) |
+| DALL·E 3 | `dall-e-3` | Text-to-image generation (Coming Soon) |
 
 ### Google Gemini  (Coming Soon)
 
@@ -297,10 +307,10 @@ ModelSet works with **any client or SDK** that supports **OpenAI** or **Anthropi
 
 ## Community
 
-- 💬 [Official Service Group](https://modelset.top/about) — Get help, share feedback, redeem codes
+- 💬 [Official Service Group](https://modelset.top/about.html) — Get help, share feedback, redeem codes
 - 📱 **WeChat Community** — Add WeChat **ccvibe2026** (note: modelSet) to join. Every 10 new members → redemption codes distributed (first come, first served), valid for all models
 - 🐛 [GitHub Issues](https://github.com/skyxiaowang/modelset/issues) — Report bugs, suggest features
-- 📝 [Help Center](https://modelset.top/about) — Tutorials and guides
+- 📝 [Help Center](https://modelset.top/about.html) — Tutorials and guides
 - ✅ **Daily Check-in** — Sign in daily for random credits, applicable to all models
 
 <div align="center">
@@ -321,7 +331,7 @@ MIT — see [LICENSE](LICENSE) for details.
 
 <div align="center">
 
-**Ready to start?** [Get your free API Key →](https://modelset.top/login)
+**Ready to start?** [Get your free API Key →](https://modelset.top/)
 
 © 2026 ModelSet. All rights reserved.
 

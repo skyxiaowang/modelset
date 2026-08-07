@@ -10,6 +10,8 @@
 
 <div align="center">
 
+<img src="assets/logo-prod.svg" alt="ModelSet Logo" width="200" />
+
 ### 让世界上每一个人都能低价用上最先进的模型，推进模型平权
 
 **一个 API Key，畅享全球顶尖 AI 模型。最低价、最稳定。**
@@ -18,7 +20,7 @@
 [![50+ 模型](https://img.shields.io/badge/模型-50%2B-c4755a?style=for-the-badge)](https://modelset.top)
 [![100K+ 开发者](https://img.shields.io/badge/开发者-100K%2B-2a2a2a?style=for-the-badge)](https://modelset.top)
 
-[🚀 免费获取 API Key](https://modelset.top/login) · [🎁 ￥1 购 $20](#-新用户福利1-购-20-额度) · [📖 文档](docs/quick-start.md) · [💬 社区](https://modelset.top/about) · [📄 FAQ](docs/faq.md)
+[🚀 免费获取 API Key](https://modelset.top/) · [🎁 ￥1 购 $20](#-新用户福利1-购-20-额度) · [📖 文档](docs/quick-start.md) · [💬 社区](https://modelset.top/about.html) · [📄 FAQ](docs/faq.md)
 
 </div>
 
@@ -26,7 +28,7 @@
 
 ### ModelSet 是什么？
 
-ModelSet 是一个 **AI 模型 API 网关/中转服务**，聚合全球最强 AI 模型（**Anthropic Claude**、**OpenAI GPT-4**、**Google Gemini** 等），以统一接口、最低价、最稳定的方式为开发者提供 API 服务。
+ModelSet 深耕 **AI 编程与智能软件工程**领域，聚焦开发者模型落地成本高、智能开发门槛高、编码效率低等行业痛点，聚合全球顶尖 AI 模型（**Anthropic Claude**、**OpenAI GPT**、**Google Gemini** 等），让全球开发者以**低成本、低门槛**使用前沿大模型与 AI 开发技术，赋能工程自动化与代码高效迭代，极致释放研发生产力。
 
 - **一个 API Key** 访问 50+ 模型
 - **全网最低价** — 按量付费，无隐藏加价
@@ -50,7 +52,7 @@ ModelSet 是一个 **AI 模型 API 网关/中转服务**，聚合全球最强 AI
 
 #### 第一步：获取 API Key
 
-访问 [modelset.top/login](https://modelset.top/login) 注册并获取 API Key。免费注册，无需信用卡。
+访问 [modelset.top](https://modelset.top/) 注册并获取 API Key。免费注册，无需信用卡。
 
 #### 第二步：配置环境变量
 
@@ -121,7 +123,7 @@ claude
 - 每新加入 **10 名会员**，群内发放兑换码，**手慢无**！
 - 兑换码可用于本平台**所有模型**
 
-👉 [加入官方服务群 →](https://modelset.top/about)
+👉 [加入官方服务群 →](https://modelset.top/about.html)
 
 #### ✅ 每日签到送额度
 
@@ -165,14 +167,24 @@ claude
 | Claude Opus 4.5 | `claude-opus-4.5` | 经典 Opus，深度分析与研究 |
 | Claude Haiku 4.5 | `claude-haiku-4.5` | 极速轻量模型，实时响应 |
 
-#### OpenAI GPT 🔄（接入中）
+#### OpenAI GPT ✅（已开通）
 
 | 模型 | 模型 ID | 说明 |
 |------|---------|------|
-| GPT-4.1 | `gpt-4.1` | 旗舰多模态，指令遵循 |
-| o3 | `o3` | 深度推理，数学与逻辑 |
-| GPT-4.1 Mini | `gpt-4.1-mini` | 轻量高效，高吞吐 |
-| DALL·E 3 | `dall-e-3` | 文生图 |
+| gpt-5.6-terra | `gpt-5.6-terra` | 新一代综合旗舰，兼顾推理、编码与 Agent |
+| gpt-5.6-sol | `gpt-5.6-sol` | 面向高强度软件工程与复杂推理 |
+| gpt-5.6-luna | `gpt-5.6-luna` | 低延迟，高频交互与轻量 Agent 场景 |
+| gpt-5.5-openai-compact | `gpt-5.5-openai-compact` | GPT-5.5 紧凑版，平衡速度与成本 |
+| gpt-5.5 | `gpt-5.5` | 稳定通用旗舰 |
+| gpt-5.4-openai-compact | `gpt-5.4-openai-compact` | GPT-5.4 紧凑版，高并发生产调用 |
+| gpt-5.4-mini | `gpt-5.4-mini` | 轻量快速，日常对话与摘要 |
+| gpt-5.4 | `gpt-5.4` | 成熟通用模型，推理与代码 |
+| gpt-5.3-codex-spark | `gpt-5.3-codex-spark` | 快速编码循环，代码生成与仓库任务 |
+| codex-auto-review | `codex-auto-review` | 自动化代码审查，缺陷与测试分析 |
+| GPT-4.1 | `gpt-4.1` | 旗舰多模态，指令遵循（接入中） |
+| o3 | `o3` | 深度推理，数学与逻辑（接入中） |
+| GPT-4.1 Mini | `gpt-4.1-mini` | 轻量高效（接入中） |
+| DALL·E 3 | `dall-e-3` | 文生图（接入中） |
 
 #### Google Gemini 🔄（接入中）
 
@@ -244,10 +256,10 @@ claude
 
 ### 社区
 
-- 💬 [官方服务群](https://modelset.top/about) — 获取帮助、分享反馈、兑换码
+- 💬 [官方服务群](https://modelset.top/about.html) — 获取帮助、分享反馈、兑换码
 - 📱 **微信社群** — 添加微信 **ccvibe2026**（备注 modelSet）入群。每新加入 10 名会员发放兑换码，手慢无，可用于所有模型
 - 🐛 [GitHub Issues](https://github.com/skyxiaowang/modelset/issues) — 报告 Bug、建议功能
-- 📝 [帮助中心](https://modelset.top/about) — 教程和指南
+- 📝 [帮助中心](https://modelset.top/about.html) — 教程和指南
 - ✅ **每日签到** — 每天签到送随机额度，可用于所有模型
 
 <div align="center">
@@ -260,7 +272,7 @@ claude
 
 <div align="center">
 
-**准备好了吗？** [免费获取 API Key →](https://modelset.top/login)
+**准备好了吗？** [免费获取 API Key →](https://modelset.top/)
 
 © 2026 ModelSet. All rights reserved.
 
