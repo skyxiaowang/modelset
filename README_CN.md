@@ -218,6 +218,7 @@ claude
 
 | 模型 | 模型 ID | 说明 |
 |------|---------|------|
+| gpt-6-astra | `gpt-6-astra` | GPT-6 系列全新旗舰，推理、编码与多模态能力全面升级 |
 | gpt-5.6-terra | `gpt-5.6-terra` | 新一代综合旗舰，兼顾推理、编码与 Agent |
 | gpt-5.6-sol | `gpt-5.6-sol` | 面向高强度软件工程与复杂推理 |
 | gpt-5.6-luna | `gpt-5.6-luna` | 低延迟，高频交互与轻量 Agent 场景 |
@@ -228,6 +229,7 @@ claude
 | gpt-5.4 | `gpt-5.4` | 成熟通用模型，推理与代码 |
 | gpt-5.3-codex-spark | `gpt-5.3-codex-spark` | 快速编码循环，代码生成与仓库任务 |
 | codex-auto-review | `codex-auto-review` | 自动化代码审查，缺陷与测试分析 |
+| gpt-image-2 | `gpt-image-2` | 新一代图像生成模型，高质量文生图与图像编辑 |
 | GPT-4.1 | `gpt-4.1` | 旗舰多模态，指令遵循（接入中） |
 | o3 | `o3` | 深度推理，数学与逻辑（接入中） |
 | GPT-4.1 Mini | `gpt-4.1-mini` | 轻量高效（接入中） |

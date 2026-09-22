@@ -239,6 +239,7 @@ We **prioritize** projects with a clear product direction, real user value, or a
 
 | Model | Model ID | Description |
 |-------|----------|-------------|
+| gpt-6-astra | `gpt-6-astra` | All-new GPT-6 family flagship, comprehensive upgrades to reasoning, coding & multimodal |
 | gpt-5.6-terra | `gpt-5.6-terra` | Next-gen general flagship, reasoning + coding + agent |
 | gpt-5.6-sol | `gpt-5.6-sol` | High-perf software engineering & complex reasoning |
 | gpt-5.6-luna | `gpt-5.6-luna` | Low latency, real-time interaction & lightweight agents |
@@ -249,6 +250,7 @@ We **prioritize** projects with a clear product direction, real user value, or a
 | gpt-5.4 | `gpt-5.4` | Mature general model, reasoning & coding |
 | gpt-5.3-codex-spark | `gpt-5.3-codex-spark` | Fast coding loops, generation & repo tasks |
 | codex-auto-review | `codex-auto-review` | Automated code review, defects & test gaps |
+| gpt-image-2 | `gpt-image-2` | Next-gen image generation, high-quality text-to-image & image editing |
 | GPT-4.1 | `gpt-4.1` | Flagship multimodal, instruction following (Coming Soon) |
 | o3 | `o3` | Deep reasoning, math & logic (Coming Soon) |
 | GPT-4.1 Mini | `gpt-4.1-mini` | Lightweight & efficient (Coming Soon) |
