@@ -150,6 +150,53 @@ Add WeChat **ccvibe2026** with note **modelSet** to join our WeChat community gr
 
 Sign in daily to receive **random credit rewards** — applicable to **all models** on the platform. The more you check in, the more you earn!
 
+### 🤝 Co-build Program
+
+Want your voice heard — or your project to move faster? The ModelSet Co-build Program offers two ways for everyone to join in, available at [Console → Co-build Program](https://modelset.top/login).
+
+#### 📣 X Posting Campaign — Share Your Experience, Earn $1–$1000 Credits
+
+<div align="center">
+
+<img src="assets/共建计划-X发帖活动.png" alt="Co-build Program - X Posting Campaign" width="800" />
+
+</div>
+
+Post a **real, public** tweet about your experience with ModelSet, submit the post link via the Co-build Program page, and receive **$1–$1000 in account credits** after manual review.
+
+**How to participate:**
+
+1. Post a public tweet on X with your genuine experience and the link `https://modelset.top`
+2. Copy the post URL and submit it at [Console → Co-build Program](https://modelset.top/login)
+3. Once approved after manual review, the reward is credited to your balance
+
+**Rules:**
+
+- The post must remain **public** and reflect **real** usage
+- Each post can be submitted **once**; duplicate or irrelevant content won't be rewarded repeatedly
+
+#### 💎 Sponsorship Application — Credits, Full Sponsorship, or Exclusive Discounts
+
+<div align="center">
+
+<img src="assets/共建计划-申请赞助.png" alt="Co-build Program - Sponsorship Application" width="800" />
+
+</div>
+
+Whether you're building an open-source project, an indie product, or a developer community, you can apply for ModelSet sponsorship:
+
+| Support Type | Details |
+|--------------|---------|
+| 💵 **Credit Support** | $1–$1000 in account credits |
+| 🎯 **Full Sponsorship** | All tokens your project needs, fully covered |
+| 🏷️ **Exclusive Discount** | Long-term or staged discounts |
+
+We **prioritize** projects with a clear product direction, real user value, or a sustainable operation plan.
+
+**Sponsorship terms:** Sponsors agree to display a ModelSet promo link on their site (as a cooperative ad, shown continuously in a suitable position). All applications are manually reviewed by our team.
+
+👉 Fill in the application form at [Console → Co-build Program](https://modelset.top/login).
+
 ## No Subscriptions. No Surprises.
 
 <div align="center">
