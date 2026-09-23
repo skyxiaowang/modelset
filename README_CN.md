@@ -205,6 +205,7 @@ claude
 |------|---------|------|
 | Claude Fable 5 | `claude-fable-5` | 创意与推理融合，多模态与长上下文 |
 | Claude Sonnet 5 | `claude-sonnet-5` | 最新旗舰编码模型，超越 Sonnet 4 |
+| Claude Opus 5.5 | `claude-opus-5.5` | Anthropic 最新推理旗舰，全面超越 Opus 5 |
 | Claude Opus 5 | `claude-opus-5` | Anthropic 最强推理旗舰，全面超越 Opus 4.8 |
 | Claude Sonnet 4.6 | `claude-sonnet-4.6` | 增强版 Sonnet，编码与推理全面提升 |
 | Claude Sonnet 4.5 | `claude-sonnet-4.5` | 经典 Sonnet，速度与质量平衡 |
@@ -219,6 +220,7 @@ claude
 | 模型 | 模型 ID | 说明 |
 |------|---------|------|
 | gpt-6-astra | `gpt-6-astra` | GPT-6 系列全新旗舰，推理、编码与多模态能力全面升级 |
+| gpt-6-sol | `gpt-6-sol` | GPT-6 系列编码特化模型，高强度软件工程与复杂推理 |
 | gpt-5.6-terra | `gpt-5.6-terra` | 新一代综合旗舰，兼顾推理、编码与 Agent |
 | gpt-5.6-sol | `gpt-5.6-sol` | 面向高强度软件工程与复杂推理 |
 | gpt-5.6-luna | `gpt-5.6-luna` | 低延迟，高频交互与轻量 Agent 场景 |

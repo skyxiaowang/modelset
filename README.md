@@ -226,6 +226,7 @@ We **prioritize** projects with a clear product direction, real user value, or a
 |-------|----------|-------------|
 | Claude Fable 5 | `claude-fable-5` | Creative + reasoning fusion, multimodal & long context |
 | Claude Sonnet 5 | `claude-sonnet-5` | Latest coding flagship, surpasses Sonnet 4 |
+| Claude Opus 5.5 | `claude-opus-5.5` | Newest reasoning flagship, surpasses Opus 5 |
 | Claude Opus 5 | `claude-opus-5` | Strongest reasoning flagship, surpasses Opus 4.8 |
 | Claude Sonnet 4.6 | `claude-sonnet-4.6` | Enhanced Sonnet, coding & reasoning boost |
 | Claude Sonnet 4.5 | `claude-sonnet-4.5` | Classic Sonnet, speed & quality balance |
@@ -240,6 +241,7 @@ We **prioritize** projects with a clear product direction, real user value, or a
 | Model | Model ID | Description |
 |-------|----------|-------------|
 | gpt-6-astra | `gpt-6-astra` | All-new GPT-6 family flagship, comprehensive upgrades to reasoning, coding & multimodal |
+| gpt-6-sol | `gpt-6-sol` | GPT-6 family coding specialist, high-perf software engineering & complex reasoning |
 | gpt-5.6-terra | `gpt-5.6-terra` | Next-gen general flagship, reasoning + coding + agent |
 | gpt-5.6-sol | `gpt-5.6-sol` | High-perf software engineering & complex reasoning |
 | gpt-5.6-luna | `gpt-5.6-luna` | Low latency, real-time interaction & lightweight agents |
